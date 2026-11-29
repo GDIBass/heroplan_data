@@ -8,6 +8,10 @@ attack: 14990
 defense: 15002
 health: 13383
 skill: Invigorating Soup
+skillsObj:
+  special: ds_firewing
+  passives: ""
+  assist: da_rallyingBreath#boostedHealth=450
 effects:
 - Recovers 3600 health for all allies.
 - All allies get +3000 attack for 3 turns.
@@ -38,5 +42,5 @@ assist:
     5 turns, up to +25% attack.
 image: https://i.imgur.com/6zA5BV6.jpg
 dtReleased: "2025-09-02"
-dtModified: ""
+dtModified: "2026-11-29"
 ...

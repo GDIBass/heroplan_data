@@ -22,6 +22,7 @@ cleanserAll:
   - Cleanser All
 da_dampeningBlaze:
   key: da_dampeningBlaze
+  icon: /img/skills/assist_dragon_dampening_blaze.webp
   title: Dampening Blaze
   text: |-
     @hitAll#hit=1010@
@@ -29,6 +30,7 @@ da_dampeningBlaze:
     @manaGenDebuffAll#mana=-10%;turns=5@
 da_drainingBlaze:
   key: da_drainingBlaze
+  icon: /img/skills/assist_dragon_draining_blaze.webp
   title: Draining Blaze
   text: |-
     @hitAll#hit=410@
@@ -37,6 +39,7 @@ da_drainingBlaze:
     @healingDebuffAll#debuff=-30%;turns=5@
 da_esotericFlame:
   key: da_esotericFlame
+  icon: /img/skills/assist_dragon_esoteric_flame.webp
   title: Esoteric Flame
   text: |-
     @hitAll#hit=420@
@@ -704,7 +707,7 @@ liftAilments:
   - Lifts {count} Ailments All
 manaGenBuffAll:
   key: manaGenBuffAll
-  text: All allies get {manaP} mana generation for {turns} turns.
+  text: All allies get {manaP} mana generation for {turns} turns. @info_manaGen#display=inlineParenthesis@
   vars:
     manaP: +10%
     turns: 5
@@ -742,9 +745,9 @@ manaReductAll:
 maxHealthReductAll:
   key: maxHealthReductAll
   text: Reduces max health of all enemies by {reduce}. The effect is stronger against
-    targets with boosted health.
+    targets with boosted health. @info_maxHealth#display=inlineParenthesis;minP=30%;extra=3800@
   vars:
-    reduce: 460
+    reduce: 3800
   types:
   - Max Health Reduction All
 reflectAilmDmg3:
@@ -1330,4 +1333,229 @@ DefIncreaseDebuffAll:
     debuffPMax: -99%
   types:
   - Increasing Defense Debuff All
+ds_harmonis:
+  key: ds_harmonis
+  title: Song of the Skies
+  text: |-
+    @hit3Minor#hit1=300%;hit2=230%@
+    @sleep1#extraP=+40%@
+info_sleep:
+  key: info_sleep
+  text: |-
+    A sleeping character cannot gain mana or attack.
+    The sleeping target is woken once it takes damage. This excludes damage from Minions, Fiends, Mega Minions and Mega Fiends.
+    This effect is uncleansable.
+  vars:
+    display: inlineParenthesis
+sleep1:
+  key: sleep1
+  text: The target falls asleep and receives {extraP} increased damage while sleeping.
+    @info_sleep#display=inlineParenthesis@
+  vars:
+    extraP: +40%
+  types:
+  - Sleep 1
+blockStatusEffectsCastAll:
+  key: blockStatusEffectsCastAll
+  text: All enemies cannot cast any new status effects on enemies or allies for {turns}
+    turns. @info_statusEffects#display=inlineParenthesis@
+  vars:
+    turns: 4
+  types:
+  - Block Status Effects Cast All
+info_statusEffects:
+  key: info_statusEffects
+  text: |-
+    This includes stacks.
+    This only includes status effects cast with Special Skills.
+  vars:
+    display: inlineParenthesis
+ds_procyon:
+  key: ds_procyon
+  title: Garbage Shock Wave
+  text: |-
+    @maxHealthReductAll#reduce=3800@
+    @blockStatusEffectsCastAll#turns=4@
+info_maxHealth:
+  key: info_maxHealth
+  text: Max health can’t get lower than {minP} of the original max health. Any boosted
+    health is reduced by an additional {extra}.
+  vars:
+    display: inlineParenthesis
+    minP: 30%
+    extra: 999
+ds_hightide:
+  key: ds_hightide
+  title: Impeccable Charge
+  text: |-
+    @hit3#hit=315%@
+    @healerSelfDmg#healP=35%@
+    @hitAllWhenTakesDmg#triggerTurns=5;triggerDmg=2000@
+info_triggerSS:
+  key: info_triggerSS
+  text: Each enemy can trigger this effect once per turn.
+  vars:
+    display: inlineParenthesis
+hitAllWhenTakesDmg:
+  key: hitAllWhenTakesDmg
+  text: For the next {triggerTurns} turns, each time the caster takes damage from
+    an enemy’s Special Skill, they deal {triggerDmg} damage to all enemies. @info_triggerSS#display=inlineParenthesis@
+  vars:
+    triggerTurns: 5
+    triggerDmg: 999
+  types:
+  - Hit All when hit by enemy SS
+ds_firewing:
+  key: ds_firewing
+  title: Invigorating Soup
+  text: |-
+    @healerAll#heal=3600@
+    @attBuffAll#attBuff=+3000;attBuffTurns=3@
+attBuffAll:
+  key: attBuffAll
+  text: All allies get {attBuff} attack for {attBuffTurns} turns.
+  vars:
+    attBuff: "+999"
+    attBuffTurns: 3
+  types:
+  - Attack Buff All
+ds_elderclaw:
+  key: ds_elderclaw
+  title: Kitten Stampede
+  text: |-
+    @hit3#hit=230%@
+    @summonFiend3#fiend=an Angry Kitten;hit=80%@
+    @fiendAbsorbs#absorbs=40%@
+    @fiendSkillBlind#blind=-35%@
+  vars:
+    fiendName: Angry Kitten
+ds_ethir:
+  key: ds_ethir
+  title: Toxic Gas Clound
+  text: |-
+    @hitAll#hit=200%@
+    @defDebuffAllUntilHealed#defDebuff=-3000@
+    @dotAllUntilHealed#dot=1500;type=Poison@
+defDebuffAllUntilHealed:
+  key: defDebuffAllUntilHealed
+  text: All enemies get {defDebuff} defense until they are healed by a Special Skill.
+  vars:
+    defDebuff: -999
+  types:
+  - Lasting Defense Debuff All
+dotAllUntilHealed:
+  key: dotAllUntilHealed
+  text: All enemies receive {dot} {type} damage each turn until they are healed by
+    a Special Skill.
+  vars:
+    dot: 999
+    type: Burn
+  types:
+  - Lasting DoT All
+ds_pearlwing:
+  key: ds_pearlwing
+  title: Pearls of Rejuvenation
+  text: |-
+    @healerAll#heal=3500@
+    @manaGenBuffAll#manaP=+25%;turns=3@
+da_shieldingBreath:
+  key: da_shieldingBreath
+  icon: /img/skills/assist_dragon_shielding_breath.webp
+  title: Shielding Breath
+  text: |-
+    @healerAll#heal=850@
+    @hitAll#hit=400@
+    @defIncreaseBuffAll#buffP=+15%;buffIncrP=1%;buffTurns=5;buffPMax=+25%@
+defIncreaseBuffAll:
+  key: defIncreaseBuffAll
+  text: All allies get {buffP} defense, and a further {buffIncrP} increase every time
+    they are hit during {buffTurns} turns, up to {buffPMax} defense.
+  vars:
+    buffP: 99%
+    buffIncrP: 1%
+    buffTurns: 5
+    buffPMax: 99%
+  types:
+  - Increasing Defense Buff All
+healingDebuff1MinorAll:
+  key: healingDebuff1MinorAll
+  text: The target gets {debuff1} healing received and all other enemies get {debuffAll}
+    healing received for {debuffTurns} turns.
+  vars:
+    debuff1: -40%
+    debuffTurns: 3
+    debuffAll: -30%
+  types:
+  - Healing Debuff All
+ds_decoris:
+  key: ds_decoris
+  title: Rose Bouqet Blast
+  text: |-
+    @hit1MinorAll#hit1=200%;hit2=150%@
+    @healingDebuff1MinorAll#debuff1=-40%;debuffTurns=3;debuffAll=-30%@
+da_summerBlaze:
+  key: da_summerBlaze
+  icon: /img/skills/assist_dragon_summer_blaze.webp
+  title: Summer Blaze
+  text: |-
+    @hitAll#hit=850@
+    @healerAll#heal=200@
+    @attDecreaseDebuffAll#debuffP=-15%;debuffDecrP=-1%;debuffTurns=5;debuffPMax=-25%@
+attDecreaseDebuffAll:
+  key: attDecreaseDebuffAll
+  text: All enemies get {debuffP} attack , and a further {debuffDecrP} decrease every
+    time they are hit during {debuffTurns} turns, down to {debuffPMax} attack.
+  vars:
+    debuffP: -99%
+    debuffDecrP: -1%
+    debuffTurns: 5
+    debuffPMax: -99%
+  types:
+  - Decreasing Attack Debuff All
+ds_timewatcher:
+  key: ds_timewatcher
+  title: Time Rewind
+  text: |-
+    @healerAll#heal=8000@
+    @reviveChanceAll#chance=35%;revHP=4000@ @info_revivedBySSLess#display=inlineParenthesis@
+info_revivedBySSLess:
+  key: info_revivedBySSLess
+  text: |-
+    After a character has been revived by a Special Skill, their HP is -50% less on each subsequent Special Skill revive.
+    After a character has been revived by a Special Skill, the chance for them to be revived is -50% on each subsequent Special Skill revive.
+  vars:
+    display: inlineParenthesis
+info_latestFirst:
+  key: info_latestFirst
+  text: The latest buffs are dispelled first.
+  vars:
+    display: inlineParenthesis
+dispelLatest2Buffs1:
+  key: dispelLatest2Buffs1
+  text: Dispels 2 buffs from the target.
+  types:
+  - Dispel Latest 2 Buffs 1
+ds_goldbeak:
+  key: ds_goldbeak
+  title: Gold Rush
+  text: |-
+    @hit1#hit=400%@
+    @dispelLatest2Buffs1#@ @info_latestFirst#@
+    @silence1#silenceTurns=4@
+silence1:
+  key: silence1
+  text: The target gets silenced for {silenceTurns} turns.
+  vars:
+    silenceTurns: 4
+  types:
+  - Silence 1
+da_disarmingBlaze:
+  key: da_disarmingBlaze
+  icon: /img/skills/assist_dragon_disarming_blaze.webp
+  title: Disarming Blaze
+  text: |-
+    @hitAll#hit=400@
+    @healerAll#heal=200@
+    @dotAll#dot=1100;type=Burn;turns=5@
+    @attDebuffAll#debuff=-20%;turns=5@
 ...

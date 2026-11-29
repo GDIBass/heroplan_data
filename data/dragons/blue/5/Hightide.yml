@@ -8,16 +8,20 @@ attack: 14978
 defense: 15157
 health: 13462
 skill: Impeccable Charge
+skillsObj:
+  special: ds_hightide
+  passives: ""
+  assist: da_drainingBlaze#hit=400;heal=200;dot=1100
 effects:
 - Deals 315% damage to the target and nearby enemies.
-- Heals the caster for 35% of damage dealth.
+- Heals the caster for 35% of damage dealt.
 - For the next 5 turns, each time the caster takes damage from an enemy’s Special
   Skill, they deal 2000 damage to all enemies. (Each enemy can trigger this effect
-  once per turn. )
+  once per turn.)
 types:
 - Hit 3
-- Self Heal
-- Damage All on hit from enemy SS
+- Heal Self
+- Hit All when hit by enemy SS
 spiritBonus:
   spiritClass: Fighter
   all:
@@ -41,5 +45,5 @@ assist:
   - All enemies get -30% decrease for any healing received for 5 turns.
 image: https://i.imgur.com/qRd6Arr.jpg
 dtReleased: "2025-09-18"
-dtModified: ""
+dtModified: "2026-11-29"
 ...

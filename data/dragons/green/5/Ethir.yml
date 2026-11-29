@@ -8,6 +8,10 @@ attack: 14838
 defense: 14918
 health: 13214
 skill: Toxic Gas Clound
+skillsObj:
+  special: ds_ethir
+  passives: ""
+  assist: da_crackingBlaze#hit=400;heal=200;dot=1100;defDebuff=-20%
 effects:
 - Deals 200% damage to all enemies.
 - All enemies get -3000 defense until they are healed by a Special Skill.
@@ -40,5 +44,5 @@ assist:
   - All enemies get -20% defense for 5 turns.
 image: https://i.imgur.com/QQRIXGj.jpg
 dtReleased: "2025-08-05"
-dtModified: ""
+dtModified: "2026-11-29"
 ...
