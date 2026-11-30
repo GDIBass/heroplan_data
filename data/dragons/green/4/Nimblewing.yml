@@ -8,13 +8,17 @@ attack: 11472
 defense: 11686
 health: 10328
 skill: Gust of Swiftness
+skillsObj:
+  special: ds_nimblewing
+  passives: ""
+  assist: da_strengtheningFlame
 effects:
 - Deals 130% damage to all enemies.
 - For the next 3 turns, all allies except the caster receive 5% mana at the end of
   the turn.
 types:
 - Hit All
-- Mana Boost over Time 4
+- Mana over Time All except Self
 spiritBonus:
   spiritClass: Paladin
   all:
@@ -38,5 +42,5 @@ assist:
   - All allies get +10% attack for 5 turns.
 image: https://i.imgur.com/YVoZTfB.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

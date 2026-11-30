@@ -1,6 +1,6 @@
 ---
 name: Judnug
-fancy_name: "Gluttonous Connoisseur Dragon"
+fancy_name: Gluttonous Connoisseur Dragon
 source: ancientUnderroot
 speed: Slow
 power: 9540
@@ -8,16 +8,20 @@ attack: 11745
 defense: 12198
 health: 10174
 skill: Bad Breath Day
+skillsObj:
+  special: ds_judnug
+  passives: ""
+  assist: da_weakeningBlaze#hit=560;heal=110;debuff=-15%
 effects:
-- Deals 230% damage to the all enemies.
+- Deals 230% damage to all enemies.
 - Heals the caster and nearby allies for 15% of damage dealt.
 - All enemies receive 4000 Poison damage over 5 turns.
 - The caster and nearby allies reduce all received damage by -28% for 5 turns.
 types:
 - Hit All
-- Heal 3
+- Healer 3
 - DoT All
-- Damage Reduction 3
+- Damage Reduction Buff 3
 spiritBonus:
   spiritClass: Monk
   all:
@@ -40,5 +44,5 @@ assist:
   - All enemies get -15% attack for 5 turns.
 image: https://i.imgur.com/7SSvBrU.jpg
 dtReleased: "2026-07-21"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

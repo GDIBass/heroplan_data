@@ -8,6 +8,10 @@ attack: 11628
 defense: 11603
 health: 10119
 skill: Breath of the Abyss
+skillsObj:
+  special: ds_xondar
+  passives: ""
+  assist: da_fieryBlaze
 effects:
 - Deals 130% damage to all enemies.
 - All enemies receive 800 Burn damage each turn until they are healed by a Special
@@ -15,8 +19,8 @@ effects:
 - All enemies get -2000 defense until they are healed by a Special Skill.
 types:
 - Hit All
-- DoT All
-- Defense Debuff All
+- Lasting DoT All
+- Lasting Defense Debuff All
 spiritBonus:
   spiritClass: Rogue
   all:
@@ -39,5 +43,5 @@ assist:
   - All enemies receive 150 Burn damage over 5 turns.
 image: https://i.imgur.com/ptnIH6v.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

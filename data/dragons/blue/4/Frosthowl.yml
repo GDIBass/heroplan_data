@@ -8,6 +8,10 @@ attack: 11755
 defense: 12125
 health: 10203
 skill: Wall of Ice
+skillsObj:
+  special: ds_frosthowl
+  passives: ""
+  assist: da_breathNourishment#hit=200;heal=100;hot=400 HP
 effects:
 - Recovers 2600 health for all allies.
 - All allies get +1800 attack for 3 turns.
@@ -37,5 +41,5 @@ assist:
   - Cleanses status ailments from all allies.
 image: https://i.imgur.com/MDmiMo1.jpg
 dtReleased: "2025-09-18"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

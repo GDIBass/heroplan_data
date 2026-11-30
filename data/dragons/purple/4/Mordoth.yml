@@ -8,12 +8,16 @@ attack: 11960
 defense: 11816
 health: 10301
 skill: Chaos Bolt Volley
+skillsObj:
+  special: ds_mordoth
+  passives: ""
+  assist: da_destabilizingBlaze#hit=200;heal=100;dot=350
 effects:
 - Deals 130% damage to 5 random enemies.
 - All enemies get -30% accuracy for 4 turns. (Chance to miss also applies to offensive
   Special Skills.)
 types:
-- Hit random 5
+- Hit Random 5
 - Blind All
 spiritBonus:
   spiritClass: Druid
@@ -38,5 +42,5 @@ assist:
   - Dispels buffs from all enemies.
 image: https://i.imgur.com/TjLBNjw.jpg
 dtReleased: "2025-09-18"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

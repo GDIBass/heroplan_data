@@ -8,12 +8,17 @@ attack: 11880
 defense: 11897
 health: 10301
 skill: Fatal Finisher
+skillsObj:
+  special: ds_skydancer
+  passives: ""
+  assist: da_fieryBlaze
 effects:
 - Deals 300% damage to the target.
-- Deals 450% damage if the target has less than 50% health remaining.
+- If the target has less than 50% health remaining, deals 450% damage instead.
 - If the target is defeated by the attack, the caster recovers 4000 health.
 types:
 - Hit 1
+- Healer Self on kill
 spiritBonus:
   spiritClass: Rogue
   all:
@@ -36,5 +41,5 @@ assist:
   - All enemies receive 150 Burn damage over 5 turns.
 image: https://i.imgur.com/VLAzxKm.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

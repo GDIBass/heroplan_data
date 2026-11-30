@@ -979,13 +979,13 @@ ssExtraDmgIncrSelf:
   - SS Increased Attack Buff Self
 ssDodgeChanceSelf:
   key: ssDodgeChanceSelf
-  text: The caster get {dodgeP} chance to dodge Special Skills that deal damage for
+  text: The caster gets {dodgeP} chance to dodge Special Skills that deal damage for
     {turns} turns.
   vars:
     dodgeP: +35%
     turns: 3
   types:
-  - SS Dodge Chance Self
+  - Dodge SS Chance Buff Self
 ds_qillix:
   key: ds_qillix
   title: Acorn Bombardment
@@ -2036,4 +2036,360 @@ defBuff3Nearby:
     buffTurns: 5
   types:
   - Defense Buff 3
+ds_groagh:
+  key: ds_groagh
+  title: Croak of Vitality
+  text: |-
+    @healerAll#heal=5600@
+    @hotAll#hot=1600 HP;turns=4@
+    @criticalChanceAll#critP=+25%;critTurns=4@ @info_criticalHits@
+info_criticalHits:
+  key: info_criticalHits
+  text: |-
+    Critical hits deal +100% more damage from normal attacks.
+    Critical hits reduce enemies' max health in PVP battles. This effect is stronger against boosted health.
+  vars:
+    display: inlineParenthesis
+ds_vraakhran:
+  key: ds_vraakhran
+  title: Talonrend
+  text: |-
+    @hit3#hit=240%@
+    @dot3#dot3=3520;dot3Type=Bleed;dot3Turns=4@
+    @ssDodgeChanceSelf#dodgeP=+30%;turns=4@
+ds_judnug:
+  key: ds_judnug
+  title: Bad Breath Day
+  text: |-
+    @hitAll#hit=230%@
+    @healer3Dmg#heal3P=15%@
+    @dotAll#dot=4000;type=Poison;turns=5@
+    @dmgReductBuff3#reduce=-28%;turns=5@
+healer3Dmg:
+  key: healer3Dmg
+  text: Heals the caster and nearby allies for {heal3P} of damage dealt.
+  vars:
+    heal3P: 15%
+  types:
+  - Healer 3
+ds_fauran:
+  key: ds_fauran
+  title: Celestial Balance
+  text: |-
+    @hit1HighHPMinorAll#hitHigh=270%;hitRest=140%@
+    @healerAllDmg#healAllP=15%@
+healerAllDmg:
+  key: healerAllDmg
+  text: Heals all allies for {healAllP} of damage dealt.
+  vars:
+    healAllP: 15%
+  types:
+  - Healer All
+ds_marzul:
+  key: ds_marzul
+  title: Calcifying Breath
+  text: |-
+    @hit1MinorNearby#hit1=230%;hit2=120%@
+    @dispelLatest1#latest=1 buff@
+    @delayedParalyze1#delay=1 turn;turns=2@
+hit1MinorNearby:
+  key: hit1MinorNearby
+  text: Deals {hit1} damage to the target and {hit2} damage to nearby enemies.
+  vars:
+    hit1: 999%
+    hit2: 999%
+  types:
+  - Hit 3
+hit1HitRandom:
+  key: hit1HitRandom
+  text: Deals {hit} damage to the target and {random} random enemies.
+  vars:
+    hit: 210%
+    random: 2
+  types:
+  - Hit 1
+  - Hit random {random}
+ds_smoldercoil:
+  key: ds_smoldercoil
+  title: Magmatic Tempest
+  text: |-
+    @hit1HitRandom#hit=210%;random=2@
+    @dotOnHit#dot=1800;turns=3@ @dotAsHealthSelf#dotP=30%@
+  vars:
+    dotType: Burn
+dotOnHit:
+  key: dotOnHit
+  text: All hit enemies receive {dot} {dotType} damage over {turns} turns.
+  vars:
+    dot: 999
+    dotType: Burn
+    turns: 3
+  types:
+  - DoT on hit
+dotAsHealthSelf:
+  key: dotAsHealthSelf
+  text: The caster absorbs {dotP} of dealt {dotType} damage as health.
+  vars:
+    dotP: 30%
+    dotType: Burn
+  types:
+  - Heal Self on DoT
+da_pacifyingBreath:
+  key: da_pacifyingBreath
+  icon: /img/skills/assist_dragon_pacifying_breath.webp
+  title: Pacifying Breath
+  text: |-
+    @hitAll#hit=200@
+    @healerAll#heal=100@
+    @hotAll#hot=400 HP;turns=5@
+    @defBuffAll#def=+15%;turns=5@
+ds_emner:
+  key: ds_emner
+  title: Spectacular Bite
+  text: |-
+    @hit1#hit=320%@
+    @dispelLatest1#latest=2 buffs@
+    @cleanseImmunity1#imm1Turns=3@
+cleanseImmunity1:
+  key: cleanseImmunity1
+  text: The target can't get their status ailments cleansed or reallocated by Special
+    Skills for {imm1Turns} turns. @info_preventCleaned@
+  vars:
+    imm1Turns: 3
+  types:
+  - Cleanse Immunity Debuff 1
+info_preventCleaned:
+  key: info_preventCleaned
+  text: This effect also prevents cleansing and reallocating of itself.
+  vars:
+    display: inlineParenthesis
+ds_mordoth:
+  key: ds_mordoth
+  title: Chaos Bolt Volley
+  text: |-
+    @hitRandom#hitP=130%;count=5@
+    @blindAll#blindAll=-30%;blindAllTurns=4@ @info_blind@
+da_destabilizingBlaze:
+  key: da_destabilizingBlaze
+  icon: /img/skills/assist_dragon_destabilizing_blaze.webp
+  title: Destabilizing Blaze
+  text: |-
+    @hitAll#hit=200@
+    @healerAll#heal=100@
+    @dotAll#dot=350;type=Burn;turns=5@
+    @dispelAll#@
+ds_frosthowl:
+  key: ds_frosthowl
+  title: Wall of Ice
+  text: |-
+    @healerAll#heal=2600@
+    @attBuffAll#attBuff=+1800;attBuffTurns=3@
+da_breathNourishment:
+  key: da_breathNourishment
+  icon: /img/skills/assist_dragon_breath_of_nourishment.webp
+  title: Breath of Nourishment
+  text: |-
+    @hitAll#hit=200@
+    @healerAll#heal=100@
+    @hotAll#hot=400 HP;turns=5@
+    @cleanserAll#@
+ds_shenlin:
+  key: ds_shenlin
+  title: Breath of Life
+  text: |-
+    @healerAll#heal=6500@
+    @cleanserLatestAll#count=3@
+    @defBuffSSAll#ssBuff=+2400;buffTurns=5@
+da_revitalizingBreath:
+  key: da_revitalizingBreath
+  icon: /img/skills/assist_dragon_revitalizing_breath.webp
+  title: Revitalizing Breath
+  text: |-
+    @healerAll#heal=500@
+    @hitAll#hit=200@
+    @hotAll#hot=150 HP;turns=5@
+ds_owlford:
+  key: ds_owlford
+  title: Wings of Recovery
+  text: |-
+    @healerAll#heal=5500@
+    @dispelLatestAll#latest=2 buffs@
+ds_nightwing:
+  key: ds_nightwing
+  title: Crescent Moon Strike
+  text: |-
+    @hit1#hit=350%@
+    @cleanserLatestAll#count=1@
+da_fieryBlaze:
+  key: da_fieryBlaze
+  icon: /img/skills/assist_dragon_fiery_blaze.webp
+  title: Fiery Blaze
+  text: |-
+    @hitAll#hit=550@
+    @healerAll#heal=100@
+    @dotAll#dot=150;type=Burn;turns=5@
+ds_luminare:
+  key: ds_luminare
+  title: Luminescent Electrocution
+  text: |-
+    @hit3#hit=185%@
+    @dispelLatest3#latest3=1 buff@ @info_latestFirst@
+    @dot3EachTurn#dot3=330-990;dot3Type=Lightning;dot3Turns=4@
+ds_nimblewing:
+  key: ds_nimblewing
+  title: Gust of Swiftness
+  text: |-
+    @hitAll#hit=130%@
+    @mot4#motTurns=3;manaP=5%@
+mot4:
+  key: mot4
+  text: For the next {motTurns} turns, all allies except the caster receive {manaP}
+    mana at the end of the turn.
+  vars:
+    motTurns: 3
+    manaP: 5%
+  types:
+  - Mana over Time All except Self
+da_strengtheningFlame:
+  key: da_strengtheningFlame
+  icon: /img/skills/assist_dragon_strengthening_flame.webp
+  title: Strengthening Flame
+  text: |-
+    @healerAll#heal=400@
+    @hitAll#hit=200@
+    @defBuffAll#def=+10%;turns=5@
+    @attBuffAll#attBuff=+10%;attBuffTurns=5@
+ds_cuddlewing:
+  key: ds_cuddlewing
+  title: Rattle of Confusion
+  text: |-
+    @hitAll#hit=150%@
+    @dispelLatestAll#latest=2 buffs@
+    @manaGenDebuffAll#mana=-25%;turns=4@ @info_manaGen@
+ds_yvestrasza:
+  key: ds_yvestrasza
+  title: Mother Dragon's Love
+  text: |-
+    @cleanserLatestAll#count=2@
+    @normalAttBuffAll#normalP=+60%;normalTurns=4@
+normalAttBuffAll:
+  key: normalAttBuffAll
+  text: All allies get {normalP} normal attack for {normalTurns} turns. @info_normalAttackMax@
+  vars:
+    normalP: +60%
+    normalTurns: 4
+  types:
+  - Normal Attack Buff All
+info_normalAttackMax:
+  key: info_normalAttackMax
+  text: If additional effects increase attack in general, normal attacks can have
+    a total maximum of {normalMax} increased power.
+  vars:
+    display: inlineParenthesis
+    normalMax: +180%
+hitBuffLessHP:
+  key: hitBuffLessHP
+  text: If the target has less than {lessThan} health remaining, deals {hitLess} damage
+    instead.
+  vars:
+    hitLess: 450%
+    lessThan: 50%
+boostHPSelfOnKill:
+  key: boostHPSelfOnKill
+  text: If the target is defeated by the attack, the caster recovers {healOnKill}
+    health.
+  vars:
+    healOnKill: 999
+  types:
+  - Healer Self on kill
+ds_skydancer:
+  key: ds_skydancer
+  title: Fatal Finisher
+  text: |-
+    @hit1#hit=300%@
+    @hitBuffLessHP#hitLess=450%@
+    @boostHPSelfOnKill#healOnKill=4000@
+ds_sassy:
+  key: ds_sassy
+  title: Claws of Fury
+  text: |-
+    @hit1MinorAll#hit1=250%;hit2=150%@
+    @hitAllWhenTakesDmg#triggerTurns=5;triggerDmg=800@
+    @hotSelf#healSelf=5000 HP;healSelfTurns=5@
+ds_eotei:
+  key: ds_eotei
+  title: Corals of Nourishment
+  text: |-
+    @healerAll#heal=6500@
+    @manaGenBuffAll#manaP=+30%;turns=5@
+    @moltenShieldAll#turns=5@
+moltenShieldAll:
+  key: moltenShieldAll
+  text: All allies get Molten Shield for {turns} turns. @info_moltenShield@
+  vars:
+    turns: 5
+  types:
+  - Molten Shield All
+info_moltenShield:
+  key: info_moltenShield
+  text: 'Molten Shield: Each time the owner of this status effect receives damage
+    from an enemy Special Skill, the attacker receives {dot} {dotType} damage over
+    {dotTurns} turns.'
+  vars:
+    display: inlineParenthesis
+    dot: 3500
+    dotType: Burn
+    dotTurns: 5
+ds_xiaofang:
+  key: ds_xiaofang
+  title: Blinding Light
+  text: |-
+    @hit1MinorAll#hit1=250%;hit2=150%@
+    @blind1MinorRest#blind1P=-40%;blindRestP=-20%;blindTurns=5@
+blind1MinorRest:
+  key: blind1MinorRest
+  text: The target gets {blind1P} accuracy and all other enemies get {blindRestP}
+    accuracy for {blindTurns} turns. @info_blind@
+  vars:
+    blind1P: -40%
+    blindRestP: -20%
+    blindTurns: 5
+  types:
+  - Blind All
+ds_deathflayer:
+  key: ds_deathflayer
+  title: Bite of Protection
+  text: |-
+    @hit3Minor#hit1=250%;hit2=150%@
+    @defBuff3Nearby#buffSelf=+2700;buffNearby=+2025;buffTurns=4@
+ds_bathosh:
+  key: ds_bathosh
+  title: Toxic Bile
+  text: |-
+    @hit3Minor#hit1=150%;hit2=250%@
+    @healer3DmgNearby#healSelf=15%;healNearby=30%@
+    @healingDebuff1MinorNearby#debuff1=-15%;debuffTurns=5;debuffNearby=-30%@
+healingDebuff1MinorNearby:
+  key: healingDebuff1MinorNearby
+  text: The target gets {debuff1} decrease and nearby enemies get {debuffNearby} decrease
+    for any healing received for {debuffTurns} turns.
+  vars:
+    debuff1: -99%
+    debuffTurns: 5
+    debuffNearby: -99%
+  types:
+  - Healing Debuff 3
+ds_xondar:
+  key: ds_xondar
+  title: Breath of the Abyss
+  text: |-
+    @hitAll#hit=130%@
+    @dotAllUntilHealed#dot=800;type=Burn@
+    @defDebuffAllUntilHealed#defDebuff=-2000@
+ds_forto:
+  key: ds_forto
+  title: Concussive Charge
+  text: |-
+    @hitAll#hit=225%@
+    @attDebuffAll#debuff=-1500;turns=6@
 ...

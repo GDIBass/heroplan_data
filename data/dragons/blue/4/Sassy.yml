@@ -8,15 +8,20 @@ attack: 11645
 defense: 11495
 health: 10290
 skill: Claws of Fury
+skillsObj:
+  special: ds_sassy
+  passives: ""
+  assist: da_fieryBlaze
 effects:
 - Deals 250% damage to the target and 150% damage to all other enemies.
-- For the next 5 turns, each time the caster takes damage from an enemy's Special
-  Skill, they deal 800 damage to all enemies.　
+- For the next 5 turns, each time the caster takes damage from an enemy’s Special
+  Skill, they deal 800 damage to all enemies. (Each enemy can trigger this effect
+  once per turn.)
 - The caster regenerates 5000 HP over 5 turns.
 types:
 - Hit All
-- Damage All on hit from enemy SS
-- Self HoT
+- Hit All when hit by enemy SS
+- HoT Self
 spiritBonus:
   spiritClass: Barbarian
   all:
@@ -39,5 +44,5 @@ assist:
   - All enemies receive 150 Burn damage over 5 turns.
 image: https://i.imgur.com/SN0Hybw.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

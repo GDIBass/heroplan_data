@@ -8,6 +8,10 @@ attack: 11962
 defense: 11823
 health: 10307
 skill: Magmatic Tempest
+skillsObj:
+  special: ds_smoldercoil
+  passives: ""
+  assist: da_crackingBlaze#hit=200;heal=100;dot=350
 effects:
 - Deals 210% damage to the target and 2 random enemies.
 - All hit enemies receive 1800 Burn damage over 3 turns. The caster absorbs 30% of
@@ -16,7 +20,7 @@ types:
 - Hit 1
 - Hit random 2
 - DoT on hit
-- Self Heal
+- Heal Self on DoT
 spiritBonus:
   spiritClass: Ranger
   all:
@@ -40,5 +44,5 @@ assist:
   - All enemies get -15% defense for 5 turns.
 image: https://i.imgur.com/xyNnFkb.jpg
 dtReleased: "2026-03-03"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

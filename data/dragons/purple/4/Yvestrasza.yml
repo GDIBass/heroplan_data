@@ -8,14 +8,18 @@ attack: 11650
 defense: 12161
 health: 10364
 skill: Mother Dragon's Love
+skillsObj:
+  special: ds_yvestrasza
+  passives: ""
+  assist: da_revitalizingBreath#hit=200;heal=500;hot=150 HP
 effects:
-- Cleanses 2 status ailments from all allies.　
-- All allies get +60% normal attack for 4 turns. This effect can be active in addition
-  to effects that alter attack in general. Normal attacks can have a total maximum
-  of +180% increased power while this effect is active.
+- Cleanses 2 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
+- All allies get +60% normal attack for 4 turns. (If additional effects increase attack
+  in general, normal attacks can have a total maximum of +180% increased power.)
 types:
-- Cleanser All
-- Attack Buff
+- Cleanse Latest 2 Ailments All
+- Normal Attack Buff All
 spiritBonus:
   spiritClass: Cleric
   all:
@@ -38,5 +42,5 @@ assist:
   - All allies regenerate 150 HP over 5 turns.
 image: https://i.imgur.com/ngSvTUu.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...
