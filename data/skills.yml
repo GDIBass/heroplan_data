@@ -25,8 +25,8 @@ da_dampeningBlaze:
   icon: /img/skills/assist_dragon_dampening_blaze.webp
   title: Dampening Blaze
   text: |-
-    @hitAll#hit=1010@
-    @healerAll#heal=210@
+    @hitAll#hit=1000@
+    @healerAll#heal=200@
     @manaGenDebuffAll#mana=-10%;turns=5@
 da_drainingBlaze:
   key: da_drainingBlaze
@@ -1213,7 +1213,7 @@ da_blindingBlaze:
   icon: /img/skills/assist_dragon_blinding_blaze.webp
   title: Blinding Blaze
   text: |-
-    @hitAll#hit=820@
+    @hitAll#hit=800@
     @healerAll#heal=200@
     @blindAll#blindAll=-20%;blindAllTurns=5@
 blindAll:
@@ -1800,7 +1800,7 @@ cleanserLatestAll:
   vars:
     count: 3
   types:
-  - Cleanse Latest {count} All
+  - Cleanse Latest {count} Ailments All
 criticalChanceAll:
   key: criticalChanceAll
   text: All allies get {critP} critical chance for {critTurns} turns.
@@ -1865,4 +1865,175 @@ dmgReductBuff3:
     turns: 4
   types:
   - Damage Reduction Buff 3
+ds_veneno:
+  key: ds_veneno
+  title: Venomous Spores
+  text: |-
+    @dotAll#dot=8000;type=Poison;turns=5@
+    @defDebuffSSAll#defDebuff=-3000;debuffTurns=5@
+    @manaGenDebuffAll#mana=-45%;turns=5@ @info_manaGen#display=inlineParenthesis@
+defDebuffSSAll:
+  key: defDebuffSSAll
+  text: All enemies get {defDebuff} defense against Special Skills for {debuffTurns}
+    turns.
+  vars:
+    defDebuff: -999
+    debuffTurns: 5
+  types:
+  - SS Defense Debuff All
+ds_saestrasz:
+  key: ds_saestrasz
+  title: Blessing of the Evergrove
+  text: |-
+    @healerAll#heal=4250@
+    @hotAll#hot=4250 HP;turns=5@
+    @attBuffAll#attBuff=+2900;attBuffTurns=5@
+    @manaGenBuffAll#manaP=+40%;turns=5@
+da_empoweringBreath:
+  key: da_empoweringBreath
+  icon: /img/skills/assist_dragon_empowering_breath.webp
+  title: Empowering Breath
+  text: |-
+    @healerAll#heal=750@
+    @hitAll#hit=400@
+    @attBuffAll#attBuff=+20%;attBuffTurns=5@
+dispelLatest1:
+  key: dispelLatest1
+  text: Dispels {latest} from the target. @info_latestFirst@
+  vars:
+    latest: 1 buff
+  types:
+  - Dispel Latest {latest} 1
+blind1:
+  key: blind1
+  text: The target gets {blind1} accuracy for {blind1Turns} turns.@info_blind@
+  vars:
+    blind1: -99%
+    blind1Turns: 3
+  types:
+  - Blind 1
+ds_ignis:
+  key: ds_ignis
+  title: Blinding Orb
+  text: |-
+    @hit1#hit=300%@
+    @dispelLatest1#latest=1 buff@
+    @blind1#blind1=-40%;blind1Turns=3@
+ds_noctur:
+  key: ds_noctur
+  title: Wings of Laceration
+  text: |-
+    @hit1MinorAll#hit1=250%;hit2=150%@
+    @dispelLatestAll#latest=1 buff@
+dispelLatestAll:
+  key: dispelLatestAll
+  text: Dispels {latest} from all enemies. @info_latestFirst@
+  vars:
+    latest: 1 buff
+  types:
+  - Dispel Latest {latest} All
+ds_stargazer:
+  key: ds_stargazer
+  title: Nebula Orb
+  text: |-
+    @hit3#hit=200%@
+    @dot3#dot3=2100;dot3Type=Poison;dot3Turns=3@
+    @manaGenDebuff3#manaGen3=-30%;manaTurns3=3@
+dot3:
+  key: dot3
+  text: The target and nearby enemies receive {dot3} {dot3Type} damage over {dot3Turns}
+    turns.
+  vars:
+    dot3: 999
+    dot3Type: Burn
+    dot3Turns: 5
+  types:
+  - DoT 3
+ds_marmora:
+  key: ds_marmora
+  title: Emerald Wind
+  text: |-
+    @healerAll#heal=6500@
+    @cleanserLatestAll#count=2@
+    @defBuffSSAll#ssBuff=+3400;buffTurns=4@
+defBuffSSAll:
+  key: defBuffSSAll
+  text: All allies get {ssBuff} defense against Special Skills for {buffTurns} turns.
+  vars:
+    ssBuff: "+999"
+    buffTurns: 4
+  types:
+  - SS Defense Buff All
+dispelLatest3:
+  key: dispelLatest3
+  text: Dispels {latest3} from the target and nearby enemies.
+  vars:
+    latest3: 2 buffs
+  types:
+  - Dispel Latest {latest3} 3
+ds_dreamcatcher:
+  key: ds_dreamcatcher
+  title: Electrified Claws
+  text: |-
+    @hit3#hit=250%@
+    @dispelLatest3#latest3=2 buffs@
+    @dot3EachTurn#dot3=500-1500;dot3Type=Lightning;dot3Turns=4@
+dot3EachTurn:
+  key: dot3EachTurn
+  text: The target and nearby enemies receive {dot3} {dot3Type} damage each turn for
+    {dot3Turns} turns. @info_randomDmg@
+  vars:
+    dot3: 9-99
+    dot3Type: Lightning
+    dot3Turns: 4
+  types:
+  - DoT 3
+ds_doombringer:
+  key: ds_doombringer
+  title: Rain of Fire
+  text: |-
+    @hitAll#hit=150%@
+    @dotAll#dot=4000;type=Burn;turns=4@
+    @defenseDebuffAll#defDebuff=-2200;turns=4@
+ds_glacio:
+  key: ds_glacio
+  title: Arctic Breeze
+  text: |-
+    @healerAll#heal=6000@
+    @dispelLatestAll#latest=2 buffs@
+    @defBuffAll#def=+3400;turns=4@
+da_fortifyingFlame:
+  key: da_fortifyingFlame
+  icon: /img/skills/assist_dragon_fortifying_flame.webp
+  title: Fortifying Flame
+  text: |-
+    @healerAll#heal=700@
+    @hitAll#hit=400@
+    @defBuffSSAll#ssBuff=+30%;buffTurns=5@
+ds_zostrasz:
+  key: ds_zostrasz
+  title: Nature's Fury
+  text: |-
+    @hit3Minor#hit1=275%;hit2=200%@
+    @healer3DmgNearby#healSelf=30%;healNearby=15%@
+    @defBuff3Nearby#buffSelf=+4000;buffNearby=+2000;buffTurns=5@
+healer3DmgNearby:
+  key: healer3DmgNearby
+  text: Heals the caster for {healSelf} of damage dealt and nearby allies for {healNearby}
+    of damage dealt.
+  vars:
+    healSelf: 30%
+    healNearby: 15%
+  types:
+  - Healer 3
+defBuff3Nearby:
+  key: defBuff3Nearby
+  text: The caster gets {buffSelf} defense and nearby allies get {buffNearby} defense
+    for {buffTurns} turns.
+  vars:
+    buffSelf: 99%
+    buffNearby: 99%
+    buffTurns: 5
+  types:
+  - Defense Buff 3
 ...

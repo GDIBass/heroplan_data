@@ -8,11 +8,16 @@ attack: 13876
 defense: 14038
 health: 12055
 skill: Blessing of the Evergrove
+skillsObj:
+  special: ds_saestrasz
+  passives: ""
+  assist: da_empoweringBreath
 effects:
 - Recovers 4250 health for all allies.
 - All allies regenerate 4250 HP over 5 turns.
 - All allies get +2900 attack for 5 turns.
-- All allies get +40% mana generation for 5 turns.
+- All allies get +40% mana generation for 5 turns. (Affects only mana generated from
+  matching shields or mana gained by the defense team at the end of their turn.)
 types:
 - Healer All
 - HoT All
@@ -40,5 +45,5 @@ assist:
   - All allies get +20% attack for 5 turns.
 image: https://i.imgur.com/7hcDVbl.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

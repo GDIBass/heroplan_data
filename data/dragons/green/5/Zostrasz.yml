@@ -8,13 +8,17 @@ attack: 13643
 defense: 13651
 health: 12131
 skill: Nature's Fury
+skillsObj:
+  special: ds_zostrasz
+  passives: ""
+  assist: da_woundingBlaze#hit=900;heal=200
 effects:
 - Deals 275% damage to the target and 200% damage to nearby enemies.
 - Heals the caster for 30% of damage dealt and nearby allies for 15% of damage dealt.
 - The caster gets +4000 defense and nearby allies get +2000 defense for 5 turns.
 types:
-- Hit All
-- Heal 3
+- Hit 3
+- Healer 3
 - Defense Buff 3
 spiritBonus:
   spiritClass: Paladin
@@ -38,5 +42,5 @@ assist:
   - All enemies get -30% decrease for any healing received for 5 turns.
 image: https://i.imgur.com/Y14RfyW.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

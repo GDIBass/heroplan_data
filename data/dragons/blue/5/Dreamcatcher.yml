@@ -8,14 +8,18 @@ attack: 13824
 defense: 13859
 health: 11952
 skill: Electrified Claws
+skillsObj:
+  special: ds_dreamcatcher
+  passives: ""
+  assist: da_weakeningBlaze#hit=800;heal=200
 effects:
 - Deals 250% damage to the target and nearby enemies.
-- Dispels 2 buffs from the target and nearby enemies.　
+- Dispels 2 buffs from the target and nearby enemies.
 - The target and nearby enemies receive 500-1500 Lightning damage each turn for 4
-  turns.
+  turns. (The amount of damage dealt is randomized each turn.)
 types:
 - Hit 3
-- Dispeller 3
+- Dispel Latest 2 buffs 3
 - DoT 3
 spiritBonus:
   spiritClass: Rogue
@@ -36,8 +40,8 @@ assist:
   effects:
   - Deals 800 damage to all enemies.
   - Recovers 200 health for all allies.
-  - All allies get +20% attack for 5 turns.
+  - All enemies get -20% attack for 5 turns.
 image: https://i.imgur.com/5zT6BEO.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...
