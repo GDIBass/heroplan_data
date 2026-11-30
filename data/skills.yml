@@ -529,9 +529,7 @@ ds_nupio:
   title: Sacred Hatchlight
   text: |-
     @healer3#heal=4000@
-    @gambler_1managen3_2dropto1#managen=+20%;manaturns=3;dropchance=20%;dropturns=3@
-  types:
-  - ""
+    @gambler_1managen3_2dropto1#managen=+15%;manaturns=3;dropchance=10%;dropturns=3@
 elemDefDebuff1:
   key: elemDefDebuff1
   text: The target gets {def} defense against {elem} for {turns} turns.
@@ -1906,7 +1904,7 @@ dispelLatest1:
   - Dispel Latest {latest} 1
 blind1:
   key: blind1
-  text: The target gets {blind1} accuracy for {blind1Turns} turns.@info_blind@
+  text: The target gets {blind1} accuracy for {blind1Turns} turns. @info_blind@
   vars:
     blind1: -99%
     blind1Turns: 3
@@ -2392,4 +2390,189 @@ ds_forto:
   text: |-
     @hitAll#hit=225%@
     @attDebuffAll#debuff=-1500;turns=6@
+da_resuscitatingBreath:
+  key: da_resuscitatingBreath
+  icon: /img/skills/assist_dragon_resuscitating_breath.webp
+  title: Resuscitating Breath
+  text: |-
+    @healerAll#heal=310@
+    @hitAll#hit=110@
+    @hotAll#hot=100 HP;turns=5@
+maxHealthReduct3:
+  key: maxHealthReduct3
+  text: Reduces max health of the target and nearby enemies by {reduce}. The effect
+    is stronger against targets with boosted health. @info_maxHealth#@
+  vars:
+    reduce: 999
+    minP: 30%
+    extra: 1500
+  types:
+  - Max Health Reduction 3
+ds_orluuth:
+  key: ds_orluuth
+  title: Omenglide
+  text: |-
+    @hit3#hit=190%@
+    @maxHealthReduct3#reduce=1500;minP=30%;extra=1500@
+    @boostHealthSelf#boostHP=1700@
+boostHealthSelf:
+  key: boostHealthSelf
+  text: Boosts health of the caster by {boostHP}. Boosted health can exceed max HP.
+  vars:
+    boostHP: 999
+  types:
+  - Boost Health Self
+ds_cappix:
+  key: ds_cappix
+  title: Draconic Tide
+  text: |-
+    @hitAll#hit=180%@
+    @dotAll#dot=2240;type=Water;turns=4@
+    @manaGenStealAll#steal=10%;stealTurns=4@
+manaGenStealAll:
+  key: manaGenStealAll
+  text: The caster steals {steal} of generated mana from all enemies over {stealTurns}
+    turns. @info_removeOnKill@
+  vars:
+    steal: 10%
+    stealTurns: 4
+  types:
+  - Mana Steal All
+info_removeOnKill:
+  key: info_removeOnKill
+  text: This effect gets removed if the caster is defeated.
+ds_phantrasz:
+  key: ds_phantrasz
+  title: Drowsy Hallows
+  text: |-
+    @healerAll#heal=4100@
+    @boostedHoTAll#boostedHoT=2000;turns=5@
+    @defBuffAll#def=+1800;turns=5@
+boostedHoTAll:
+  key: boostedHoTAll
+  text: All allies regenerate {boostedHoT} boosted health over {turns} turns. Boosted
+    health can exceed max HP.
+  vars:
+    boostedHoT: 999
+    turns: 5
+  types:
+  - Boosted HoT All
+da_cauterizingBlaze:
+  key: da_cauterizingBlaze
+  icon: /img/skills/assist_dragon_cauterizing_blaze.webp
+  title: Cauterizing Blaze
+  text: |-
+    @hitAll#hit=360@
+    @healerAll#heal=60@
+    @defenseDebuffAll#defDebuff=-10%;turns=5@
+ds_cruug:
+  key: ds_cruug
+  title: Frantic Pincers
+  text: |-
+    @hit2Edge#hit=250%@
+    @healingDebuff2#healDebuff3=-30%;healDebuff3Turns=3@
+healingDebuff2:
+  key: healingDebuff2
+  text: The enemies on the edges of the enemy formation get {healDebuff3} healing
+    received for {healDebuff3Turns} turns.
+  vars:
+    healDebuff3: -30%
+    healDebuff3Turns: 3
+  types:
+  - Healing Debuff 2
+ds_phebix:
+  key: ds_phebix
+  title: Sticky Tongue
+  text: |-
+    @hit1#hit=300%@
+    @buffSteal2Random1#steal1Count=2@
+    @healingSteal1#steal1P=50%;steal1Turns=4@
+buffSteal2Random1:
+  key: buffSteal2Random1
+  text: Steals {steal1Count} random dispellable buffs from the target to the caster.
+  vars:
+    steal1Count: 2
+  types:
+  - Steals {steal1Count} random Buffs 1
+healingSteal1:
+  key: healingSteal1
+  text: The caster steals {steal1P} of any healing applied to the target for {steal1Turns}
+    turns.
+  vars:
+    steal1P: 50%
+    steal1Turns: 4
+  types:
+  - Healing Steal 1
+hitRandomDifferent1:
+  key: hitRandomDifferent1
+  text: Deals {random1Hit} damage to a random different enemy. @info_targetRandom@
+  vars:
+    random1Hit: 230%
+  types:
+  - Hit random 1
+info_targetRandom:
+  key: info_targetRandom
+  text: This effect targets the same enemy as the first hit if there are no other
+    valid targets.
+  vars:
+    display: inlineParenthesis
+ds_talonshine:
+  key: ds_talonshine
+  title: Cute and Dangerous
+  text: |-
+    @hit1#hit=230%@
+    @hitRandomDifferent1#random1Hit=230%@
+    @elemDefDebuffOnHit#hitDebuffP=-2000;hitDebuffElem=Holy;hitDebuffTurns=4@
+ds_duskwing:
+  key: ds_duskwing
+  title: Sonic Roar
+  text: |-
+    @hit1#hit=300%@
+    @elemDefDebuff1#def=-2300;elem=Dark;turns=4@
+    @blind1#blind1=-40%;blind1Turns=4@
+ds_flutterfly:
+  key: ds_flutterfly
+  title: Corrosive Pollen
+  text: |-
+    @hit3#hit=200%@
+    @defDebuff3#defDebuff3=-1800;defDebuff3Turns=4@
+    @dot3#dot3=3040;dot3Type=Poison;dot3Turns=4@
+ds_tropicus:
+  key: ds_tropicus
+  title: Tropical Ambush
+  text: |-
+    @hitAll#hit=130%@
+    @attDebuffAll#debuff=-1000;turns=3@
+da_blazeSuppression:
+  key: da_blazeSuppression
+  icon: /img/skills/assist_dragon_blaze_of_suppression.webp
+  title: Blaze of Suppression
+  text: |-
+    @hitAll#hit=100@
+    @healerAll#heal=50@
+    @dotAll#dot=250;type=Burn;turns=5@
+    @dispelAll#@
+ds_viletusk:
+  key: ds_viletusk
+  title: Fearless Charge
+  text: |-
+    @hit3Minor#hit1=285%;hit2=200%@
+    @healerAllDmg#healAllP=25%@
+    @defBuffSelf#defSelf=+3000;defSelfTurns=5@
+defBuffSelf:
+  key: defBuffSelf
+  text: The caster gets {defSelf} defense for {defSelfTurns} turns.
+  vars:
+    defSelf: "+999"
+    defSelfTurns: 5
+  types:
+  - Defense Buff Self
+da_searingBlaze:
+  key: da_searingBlaze
+  icon: /img/skills/assist_dragon_searing_blaze.webp
+  title: Searing Blaze
+  text: |-
+    @hitAll#hit=350@
+    @healerAll#heal=50@
+    @attDebuffAll#debuff=-10%;turns=5@
 ...

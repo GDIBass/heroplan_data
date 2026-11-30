@@ -8,6 +8,10 @@ attack: 9263
 defense: 9950
 health: 8907
 skill: Sacred Hatchlight
+skillsObj:
+  special: ds_nupio
+  passives: ""
+  assist: da_resuscitatingBreath
 effects:
 - Recovers 4000 health for the caster and nearby allies.
 - 'Randomly casts one of the following alternatives:'
@@ -43,5 +47,5 @@ assist:
   - All allies regenerate 100 HP over 5 turns.
 image: https://i.imgur.com/sG5cEoo.jpg
 dtReleased: "2026-11-10"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

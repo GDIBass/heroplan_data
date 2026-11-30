@@ -8,6 +8,10 @@ attack: 9769
 defense: 9395
 health: 8658
 skill: Frantic Pincers
+skillsObj:
+  special: ds_cruug
+  passives: ""
+  assist: da_empoweringBreath#heal=300;hit=100;attBuff=+10%
 effects:
 - Deals 250% damage to the enemies on the edges of the enemy formation. If there is
   only one enemy, the damage is doubled.
@@ -38,5 +42,5 @@ assist:
   - All allies get +10% attack for 5 turns.
 image: https://i.imgur.com/YP28Qh5.jpg
 dtReleased: "2026-04-28"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

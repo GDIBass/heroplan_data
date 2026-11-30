@@ -8,6 +8,10 @@ attack: 9588
 defense: 9562
 health: 8742
 skill: Corrosive Pollen
+skillsObj:
+  special: ds_flutterfly
+  passives: ""
+  assist: da_cauterizingBlaze#heal=50;hit=350
 effects:
 - Deals 200% damage to the target and nearby enemies.
 - The target and nearby enemies get -1800 defense for 4 turns.
@@ -33,10 +37,10 @@ spiritBonus:
 assist:
   name: Cauterizing Blaze
   effects:
-  - Deals 350 damage  to all enemies.
+  - Deals 350 damage to all enemies.
   - Recovers 50 health for all allies.
   - All enemies get -10% defense for 5 turns.
 image: https://i.imgur.com/6jzR800.jpg
 dtReleased: "2025-10-28"
-dtModified: ""
+dtModified: "2026-12-01"
 ...
