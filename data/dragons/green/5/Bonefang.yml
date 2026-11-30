@@ -8,14 +8,19 @@ attack: 13837
 defense: 13744
 health: 12145
 skill: Unchained Jaws
+skillsObj:
+  special: ds_bonefang
+  passives: ""
+  assist: da_woundingBlaze#hit=900;heal=200
 effects:
 - Deals 300% damage to the target.
-- Cleanses 1 status ailment from the caster.　
+- Cleanses 1 status ailment from the caster. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 - The target gets -60% decrease for any healing received for 3 turns. This effect
   can't be cleansed.
 types:
 - Hit 1
-- Self Clean
+- Clean Latest Self
 - Healing Debuff 1
 spiritBonus:
   spiritClass: Barbarian
@@ -39,5 +44,5 @@ assist:
   - All enemies get -30% decrease for any healing received for 5 turns.
 image: https://i.imgur.com/Hn8ooBI.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

@@ -8,6 +8,10 @@ attack: 14590
 defense: 14492
 health: 12899
 skill: Loom of Destruction
+skillsObj:
+  special: ds_doomweaver
+  passives: ""
+  assist: da_cripplingBlaze#hit=400;heal=200;dot=1100
 effects:
 - Deals 200% damage to all enemies.
 - All damage all enemies receive is increased by +35% for 4 turns.
@@ -37,5 +41,5 @@ assist:
   - All enemies get -10% mana generation for 5 turns.
 image: https://i.imgur.com/fHBvBrq.jpg
 dtReleased: "2025-05-26"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

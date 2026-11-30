@@ -8,6 +8,10 @@ attack: 13756
 defense: 13497
 health: 12125
 skill: Frozen Orb
+skillsObj:
+  special: ds_aranth
+  passives: ""
+  assist: da_protectiveBreath
 effects:
 - Deals 150% damage to all enemies.
 - All enemies get -2200 attack until they are healed by a Special Skill.
@@ -16,7 +20,7 @@ effects:
 types:
 - Hit All
 - Attack Debuff All
-- DoT All
+- Lasting DoT All
 spiritBonus:
   spiritClass: Fighter
   all:
@@ -34,10 +38,10 @@ spiritBonus:
 assist:
   name: Protective Breath
   effects:
-  - Recovers 200 health for all allies.
+  - Recovers 700 health for all allies.
   - Deals 400 damage to all enemies.
-  - All enemies get +20% defense for 5 turns.
+  - All allies get +20% defense for 5 turns.
 image: https://i.imgur.com/BURocSy.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

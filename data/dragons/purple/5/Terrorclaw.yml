@@ -8,6 +8,10 @@ attack: 13952
 defense: 14032
 health: 12199
 skill: Claws of the Night
+skillsObj:
+  special: ds_terrorclaw
+  passives: ""
+  assist: da_blazeTorment#hit=800;heal=200
 effects:
 - Deals 245% damage to the target and nearby enemies.
 - The target and nearby enemies get -4000 defense for 3 turns.
@@ -29,12 +33,12 @@ spiritBonus:
     defense: "+30"
     health: "+30"
 assist:
-  name: Blaze of Tournament
+  name: Blaze of Torment
   effects:
   - Deals 800 damage to all enemies.
   - Recovers 200 health for all allies.
   - Reduces the mana of all enemies by 20%.
 image: https://i.imgur.com/vaD4qIs.jpg
 dtReleased: "2025-02-04"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

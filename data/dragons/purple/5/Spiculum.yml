@@ -8,17 +8,21 @@ attack: 14314
 defense: 14508
 health: 12844
 skill: Aggravating Gaze
+skillsObj:
+  special: ds_spiculum
+  passives: ""
+  assist: da_breathRetribution
 effects:
 - Recovers 5000 health for the caster.
-- The caster gets Taunt that prevents enemies from using Special Skills on the caster’s
+- The caster gets Taunt that prevents enemies from using Special Skills on the caster's
   allies for 5 turns.
 - The caster counterattacks with 170% of the damage received for 5 turns.
 - The caster regenerates 4500 HP over 5 turns.
 types:
-- Self heal
+- Healer Self
 - Taunt
-- Counterattack
-- Self HoT
+- Counterattack Self
+- HoT Self
 spiritBonus:
   spiritClass: Fighter
   all:
@@ -41,5 +45,5 @@ assist:
   - All allies counterattack with 30% of the damage received for 5 turns.
 image: https://i.imgur.com/uOtcl71.jpg
 dtReleased: "2025-04-28"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

@@ -8,6 +8,10 @@ attack: 14224
 defense: 14261
 health: 12493
 skill: Undying Heads
+skillsObj:
+  special: ds_mordax
+  passives: ""
+  assist: da_blazeUndying#hit=400;heal=200;dot=900
 effects:
 - Deals 200% damage to the target and nearby enemies.
 - Summons a Hydra Head Minion for the caster and nearby allies with 20% HP and 85%
@@ -17,7 +21,8 @@ effects:
 - This effect may only happen once per Hydra Head Minion.
 types:
 - Hit 3
-- Summoner
+- Minion Summoner 3
+- Summoner random 1 on minion defeat
 spiritBonus:
   spiritClass: Druid
   all:
@@ -37,10 +42,10 @@ assist:
   effects:
   - Deals 400 damage to all enemies.
   - Recovers 200 health for all allies.
-  - All enemies receive 900 Burn damage over turns.
+  - All enemies receive 900 Burn damage over 5 turns.
   - All enemies can't get their status ailments cleansed or reallocated by Special
     Skills for 5 turns.
 image: https://i.imgur.com/5ydjbcM.jpg
 dtReleased: "2025-03-18"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

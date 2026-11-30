@@ -70,7 +70,7 @@ ds_cretrix:
   title: Voltaic Lash
   text: |-
     @hit1#hit=300%@
-    @dotRandomTurns#dot=800-2400;type=Lightning;turns=3@
+    @dotRandomTurns#dot=800-2400;type=Lightning;turns=3@ @info_randomDmg#display=inlineParenthesis@
     @attackDebuff1#attdebuff=-3500;turns=3@
 ds_cryonia:
   key: ds_cryonia
@@ -267,8 +267,7 @@ blazingRaveDance:
   - Extend Dance if hit by SS
 blind3:
   key: blind3
-  text: The target and nearby enemies get {blind} accuracy for {turns} turns. (Chance
-    to miss also applies to offensive Special Skills.)
+  text: The target and nearby enemies get {blind} accuracy for {turns} turns. @info_blind@
   vars:
     blind: -40%
     turns: 3
@@ -353,8 +352,8 @@ da_corrosiveBlaze:
   icon: /img/skills/assist_dragon_corrosive_blaze.webp
   title: Corrosive Blaze
   text: |-
-    @hitAll#hit=810@
-    @healerAll#heal=210@
+    @hitAll#hit=800@
+    @healerAll#heal=200@
     @defenseDebuffAll#defDebuff=-20%;turns=5@
 da_crackingBlaze:
   key: da_crackingBlaze
@@ -509,7 +508,7 @@ dotOnHitEachTurn:
   - Random DoT on hit
 dotRandomTurns:
   key: dotRandomTurns
-  text: The target receives {dot} {type} damage each turn for {turns} turns. @info_randomDmg@
+  text: The target receives {dot} {type} damage each turn for {turns} turns.
   vars:
     dot: 800-2400
     type: Lightning
@@ -575,8 +574,7 @@ fiendAbsorbs:
 fiendSkillBlind:
   key: fiendSkillBlind
   text: When summoned, the {fiendName} Fiend gives {blind} accuracy for its owner
-    as long as the target has {fiendName} Fiends. This effect can’t be cleansed. (Chance
-    to miss also applies to offensive Special Skills.)
+    as long as the target has {fiendName} Fiends. This effect can’t be cleansed. @info_blind@
   vars:
     fiendName: ""
     blind: -35%
@@ -1321,11 +1319,11 @@ da_autumnBlaze:
     @hitAll#hit=400@
     @healerAll#heal=200@
     @dotAll#dot=1100;type=Burn;turns=5@
-    @DefIncreaseDebuffAll#debuffP=-15%;debuffIncrP=-1%;debuffTurns=5;debuffPMax=-25%@
-DefIncreaseDebuffAll:
-  key: DefIncreaseDebuffAll
+    @defDecreaseDebuffAll#debuffP=-15%;debuffIncrP=-1%;debuffTurns=5;debuffPMax=-25%@
+defDecreaseDebuffAll:
+  key: defDecreaseDebuffAll
   text: All enemies get {debuffP} defense, and a further {debuffIncrP} decrease every
-    time they are hit during {debuffTurns} turns, up to {debuffPMax} defense.
+    time they are hit for {debuffTurns} turns, up to {debuffPMax} defense.
   vars:
     debuffP: -99%
     debuffIncrP: -1%
@@ -1558,4 +1556,313 @@ da_disarmingBlaze:
     @healerAll#heal=200@
     @dotAll#dot=1100;type=Burn;turns=5@
     @attDebuffAll#debuff=-20%;turns=5@
+ds_doomweaver:
+  key: ds_doomweaver
+  title: Loom of Destruction
+  text: |-
+    @hitAll#hit=200%@
+    @dmgIncDebuffAll#dmgInc=+35%;incT=4@
+ds_regium:
+  key: ds_regium
+  title: Bites of Disorientation
+  text: |-
+    @hitRandom#hitP=180%;count=6@
+    @blindAll#blindAll=-35%;blindAllTurns=5@ @info_blind@
+info_blind:
+  key: info_blind
+  text: Chance to miss also applies to offensive Special Skills.
+  vars:
+    display: inlineParenthesis
+da_breathBulwark:
+  key: da_breathBulwark
+  icon: /img/skills/assist_dragon_breath_of_bulwark.webp
+  title: Breath of Bulwark
+  text: |-
+    @healerAll#heal=850@
+    @hitAll#hit=400@
+    @dispellImmunAll#turns=5@
+healerSelf:
+  key: healerSelf
+  text: Recovers {healSelf} health for the caster.
+  vars:
+    healSelf: 999
+  types:
+  - Healer Self
+counterattack1:
+  key: counterattack1
+  text: The caster counterattacks with {counter1} of the damage received for {counter1Turns}
+    turns.
+  vars:
+    counter1: 99%
+    counter1Turns: 5
+  types:
+  - Counterattack Self
+hotSelf:
+  key: hotSelf
+  text: The caster regenerates {healSelf} over {healSelfTurns} turns.
+  vars:
+    healSelf: 4500 HP
+    healSelfTurns: 5
+  types:
+  - HoT Self
+ds_spiculum:
+  key: ds_spiculum
+  title: Aggravating Gaze
+  text: |-
+    @healerSelf#healSelf=5000@
+    @taunt#tauntTurns=5@
+    @counterattack1#counter1=170%;counter1Turns=5@
+    @hotSelf#healSelf=4500 HP;healSelfTurns=5@
+da_breathRetribution:
+  key: da_breathRetribution
+  icon: /img/skills/assist_dragon_breath_of_retribution.webp
+  title: Breath of Retribution
+  text: |-
+    @healerAll#heal=800@
+    @hitAll#hit=400@
+    @counterattackAll#counter=30%;counterTurns=5@
+defDecreaseDebuff1:
+  key: defDecreaseDebuff1
+  text: The target gets {defDebuff1} defense, and a further {defDecr1} defense every
+    time they are hit for {defDebuff1Turns} turns, up to {defDebuff1Max} defense.
+  vars:
+    defDebuff1: -999
+    defDecr1: -150
+    defDebuff1Turns: 3
+    defDebuff1Max: -999
+  types:
+  - Decreasing Defense Debuff 1
+ds_ombro:
+  key: ds_ombro
+  title: Fracturing Shards
+  text: |-
+    @hit1#hit=300%@
+    @defDecreaseDebuff1#defDebuff1=-4400;defDecr1=-150;defDebuff1Turns=3;defDebuff1Max=-5900@
+da_crashingBlaze:
+  key: da_crashingBlaze
+  icon: /img/skills/assist_dragon_crashing_blaze.webp
+  title: Crashing Blaze
+  text: |-
+    @hitAll#hit=800@
+    @healerAll#heal=200@
+    @dotAll#dot=500;type=Burn;turns=5@
+minionSummon3:
+  key: minionSummon3
+  text: Summons a {minionType} Minion for the caster and nearby allies with {minionHP}
+    HP and {minionAtt} attack inherited from the caster.
+  vars:
+    minionType: Hydra Head
+    minionHP: 99%
+    minionAtt: 99%
+  types:
+  - Minion Summoner 3
+minionDefeatedBuff:
+  key: minionDefeatedBuff
+  text: |-
+    When the {minionType} Minion is defeated, a random ally receives a Reborn {minionType} Minion that inherits the stats of the original Minion.
+    This effect may only happen once per {minionType} Minion.
+  vars:
+    minionType: Hydra Head
+  types:
+  - Summoner random 1 on minion defeat
+ds_mordax:
+  key: ds_mordax
+  title: Undying Heads
+  text: |-
+    @hit3#hit=200%@
+    @minionSummon3#minionType=Hydra Head;minionHP=20%;minionAtt=85%@
+    @minionDefeatedBuff#minionType=Hydra Head@
+targetDefeatedByDmgAll:
+  key: targetDefeatedByDmgAll
+  text: If the target is defeated by {type} damage, all enemies receive {dmgAll} damage.
+  vars:
+    type: Lightning
+    dmgAll: 999
+  types:
+  - Damage All if defeated by DoT
+ds_stormcaller:
+  key: ds_stormcaller
+  title: Eye of the Storm
+  text: |-
+    @hit1#hit=280%@
+    @dotRandomTurns#dot=750-2250;turns=3@ @targetDefeatedByDmgAll#dmgAll=3500@ @info_randomDmg#display=inlineParenthesis@
+  vars:
+    type: Lightning
+ds_blaze:
+  key: ds_blaze
+  title: Will of Fire
+  text: |-
+    @hit3#hit=315%@
+    @attackDebuff3#debuff3=-4200;debuff3Turns=4@
+attackDebuff3:
+  key: attackDebuff3
+  text: The target and nearby enemies get {debuff3} attack for {debuff3Turns} turns.
+  vars:
+    debuff3: -4200
+    debuff3Turns: 4
+  types:
+  - Attack Debuff 3
+da_volcanicBlaze:
+  key: da_volcanicBlaze
+  icon: /img/skills/assist_dragon_volcanic_blaze.webp
+  title: Volcanic Blaze
+  text: |-
+    @hitAll#hit=900@
+    @healerAll#heal=200@
+    @defDecreaseDebuffAll#debuffP=-10%;debuffIncrP=-1%;debuffTurns=5;debuffPMax=-20%@
+ds_terrorclaw:
+  key: ds_terrorclaw
+  title: Claws of the Night
+  text: |-
+    @hit3#hit=245%@
+    @defDebuff3#defDebuff3=-4000;defDebuff3Turns=3@
+defDebuff3:
+  key: defDebuff3
+  text: The target and nearby enemies get {defDebuff3} defense for {defDebuff3Turns}
+    turns.
+  vars:
+    defDebuff3: -999
+    defDebuff3Turns: 3
+  types:
+  - Defense Debuff 3
+ds_ardentis:
+  key: ds_ardentis
+  title: Electric Dragonfire
+  text: |-
+    @hit1#hit=350%@
+    @dotRandomlyCasts1#alt1Name=Alternative1;alt1DoT=4800;alt1DoTType=Burn;alt1Turns=4;alt2Name=Alternative2;alt2DoTType=Lightning;alt2DoT=700-2100;alt2Turns=4@
+dotRandomlyCasts1:
+  key: dotRandomlyCasts1
+  text: |-
+    Randomly casts one of the following alternatives:
+    {alt1Name}:
+     * The target receives {alt1DoT} {alt1DoTType} damage over {alt1Turns} turns.
+    {alt2Name}:
+     * The target receives {alt2DoT} {alt2DoTType} damage each turn for {alt2Turns} turns.
+  vars:
+    alt1Name: Alternative1
+    alt1DoT: 999
+    alt1DoTType: Burn
+    alt1Turns: 4
+    alt2Name: Alternative2
+    alt2DoTType: Lightning
+    alt2DoT: 700-2100
+    alt2Turns: 4
+  types:
+  - DoT 1
+cleanserLatestSelf:
+  key: cleanserLatestSelf
+  text: Cleanses {count} status ailment from the caster. @info_cleanseAilments@
+  vars:
+    count: 1
+  types:
+  - Clean Latest Self
+info_cleanseAilments:
+  key: info_cleanseAilments
+  text: Status ailments are cleansed in the order they have been received. The latest
+    status ailments are cleansed first.
+  vars:
+    display: inlineParenthesis
+ds_bonefang:
+  key: ds_bonefang
+  title: Unchained Jaws
+  text: |-
+    @hit1#hit=300%@
+    @cleanserLatestSelf#count=1@
+    @healingDebuff1#debuff1=-60%;debuff1Turns=3@ @info_uncleansable@
+info_uncleansable:
+  key: info_uncleansable
+  text: This effect can't be cleansed.
+manaReduct1:
+  key: manaReduct1
+  text: Reduces the mana of the target by {reduct1}.
+  vars:
+    reduct1: 99%
+  types:
+  - Mana Reduction 1
+ds_cindron:
+  key: ds_cindron
+  title: Fiery Charge
+  text: |-
+    @hit1#hit=300%@
+    @manaReduct1#reduct1=20%@
+    @dot1#dot=4800;dotType=Burn;turns=3@
+ds_lux:
+  key: ds_lux
+  title: Sanctuary of Light
+  text: |-
+    @healerAll#heal=8000@
+    @cleanserLatestAll#count=3@
+    @criticalChanceAll#critP=+50%;critTurns=5@
+cleanserLatestAll:
+  key: cleanserLatestAll
+  text: Cleanses {count} status ailments from all allies. @info_cleanseAilments@
+  vars:
+    count: 3
+  types:
+  - Cleanse Latest {count} All
+criticalChanceAll:
+  key: criticalChanceAll
+  text: All allies get {critP} critical chance for {critTurns} turns.
+  vars:
+    critP: +50%
+    critTurns: 5
+  types:
+  - Critical Chance Buff All
+da_inspirationalBreath:
+  key: da_inspirationalBreath
+  icon: /img/skills/assist_dragon_inspirational_breath.webp
+  title: Inspirational Breath
+  text: |-
+    @healerAll#heal=950@
+    @hitAll#hit=400@
+    @criticalChanceAll#critP=+30%;critTurns=5@
+ds_aranth:
+  key: ds_aranth
+  title: Frozen Orb
+  text: |-
+    @hitAll#hit=150%@
+    @attDebuffAllUntilHealed#attDebuff=-2200@
+    @dotAllUntilHealed#dot=1000;type=Frost@
+attDebuffAllUntilHealed:
+  key: attDebuffAllUntilHealed
+  text: All enemies get {attDebuff} attack until they are healed by a Special Skill.
+  vars:
+    attDebuff: -999
+  types:
+  - Attack Debuff All
+da_protectiveBreath:
+  key: da_protectiveBreath
+  icon: /img/skills/assist_dragon_protective_breath.webp
+  title: Protective Breath
+  text: |-
+    @healerAll#heal=700@
+    @hitAll#hit=400@
+    @defBuffAll#def=+20%;turns=5@
+ds_leafheart:
+  key: ds_leafheart
+  title: Wings of Thorn
+  text: |-
+    @hit3Minor#hit1=300%;hit2=175%@
+    @riposteBack3WhenHitBySS#riposteTurns=4;riposteDmg=2000@
+    @dmgReductBuff3#reduce=-35%;turns=4@
+riposteBack3WhenHitBySS:
+  key: riposteBack3WhenHitBySS
+  text: For the next {riposteTurns} turns, each time the caster and nearby allies
+    take damage from an enemy's Special Skill, they deal {riposteDmg} damage to the
+    attacker. @info_triggerSS@
+  vars:
+    riposteTurns: 4
+    riposteDmg: 999
+  types:
+  - Counterattack 3 when hit by SS
+dmgReductBuff3:
+  key: dmgReductBuff3
+  text: The caster and nearby allies reduce all received damage by {reduce} for {turns}
+    turns.
+  vars:
+    reduce: -99%
+    turns: 4
+  types:
+  - Damage Reduction Buff 3
 ...

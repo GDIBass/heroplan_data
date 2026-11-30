@@ -8,6 +8,10 @@ attack: 14193
 defense: 14014
 health: 12351
 skill: Will of Fire
+skillsObj:
+  special: ds_blaze
+  passives: ""
+  assist: da_volcanicBlaze
 effects:
 - Deals 315% damage to the target and nearby enemies.
 - The target and nearby enemies get -4200 attack for 4 turns.
@@ -34,8 +38,8 @@ assist:
   - Deals 900 damage to all enemies.
   - Recovers 200 health for all allies.
   - All enemies get -10% defense, and a further -1% decrease every time they are hit
-    for 5 turns.
+    for 5 turns, up to -20% defense.
 image: https://i.imgur.com/J8ssiWz.jpg
 dtReleased: "2025-02-18"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

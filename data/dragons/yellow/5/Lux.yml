@@ -8,13 +8,18 @@ attack: 13775
 defense: 13859
 health: 12096
 skill: Sanctuary of Light
+skillsObj:
+  special: ds_lux
+  passives: ""
+  assist: da_inspirationalBreath
 effects:
 - Recovers 8000 health for all allies.
-- Cleanses 3 status ailments from all allies.　
+- Cleanses 3 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 - All allies get +50% critical chance for 5 turns.
 types:
 - Healer All
-- Cleanser
+- Cleanse Latest 3 All
 - Critical Chance Buff All
 spiritBonus:
   spiritClass: Cleric
@@ -38,5 +43,5 @@ assist:
   - All allies get +30% critical chance for 5 turns.
 image: https://i.imgur.com/JtDxhXC.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...
