@@ -1,0 +1,78 @@
+---
+code: 122
+key: nutcracker
+image: https://i.imgur.com/9X9fkvO.png
+description: Nutcracker
+famDescText: Nutcracker Family
+bonus:
+- 'Bonus for 1/2/3 Heroes:'
+- ' * When this character summons a Minion or a Fiend, there is a 35% / 40% / 45%
+  chance to summon an additional Minion or Fiend. (The chance for an additional summon
+  is separate for each target that receives a Minion or a Fiend. Additional summons
+  can only occur from Special Skills. The additional summon will always match the
+  original summoned Minion or Fiend.)'
+- The members of this family have additional perks in the Peppermint Parade event.
+bonusCostume-5star: ""
+bonusCostume-4star: ""
+bonusCostume-3star: ""
+costumebonus-ascension:
+  3:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+  4:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+    16: ""
+    17: ""
+    18: ""
+    19: ""
+    20: ""
+  5:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+    16: ""
+    17: ""
+    18: ""
+    19: ""
+    20: ""
+zodiacAnimals: ""
+...
