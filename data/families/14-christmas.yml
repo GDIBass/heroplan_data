@@ -1,12 +1,76 @@
-key: christmas
+---
 code: 14
-description: Christmas
+key: christmas
 image: https://i.imgur.com/icjpHCr.png
+description: Christmas
+famDescText: Christmas
 bonus:
-  - "Bonus for 2/3 Unique Heroes:"
-  - "+2%/ +3% health for Minions inherited from their summoner."
-  - "+5%/+10% attack for Minions inherited from their summoner."
-  - "The members of this family have additional perks in the Santa's Challenge event."
-bonuscostume-5star: 37/37/38/5
-bonuscostume-4star: 25/25/25/5
-bonuscostume-3star: 20/20/25/5
+- 'Bonus for 2/3 Heroes:'
+- +2% / +3% health for Minions inherited from their summoner.
+- +5% /+10% attack for Minions inherited from their summoner.
+- The members of this family have additional perks in the Peppermint Parade (aka Santa's
+  Challenge) event.
+bonusCostume-5star: 37/37/38/5
+bonusCostume-4star: 25/25/25/5
+bonusCostume-3star: 20/20/25/5
+costumebonus-ascension:
+  3:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+  4:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+    16: ""
+    17: ""
+    18: ""
+    19: ""
+    20: ""
+  5:
+    1: ""
+    2: ""
+    3: ""
+    4: ""
+    5: ""
+    6: ""
+    7: ""
+    8: ""
+    9: ""
+    10: ""
+    11: ""
+    12: ""
+    13: ""
+    14: ""
+    15: ""
+    16: ""
+    17: ""
+    18: ""
+    19: ""
+    20: ""
+zodiacAnimals: ""
+...

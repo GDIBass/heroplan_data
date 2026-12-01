@@ -37,4 +37,46 @@ lb2:
   attack: 1051
   defense: 995
   health: 1780
+costume:
+  design: costume1
+  bonuses: 72/72/72/5
+  class: Paladin
+  power: 1378
+  attack: 1469
+  defense: 1398
+  health: 2483
+  skill: Malevolent Utensils
+  effects:
+  - Deals 370% damage to the target and nearby enemies.
+  - Deals additional 10% damage per each Ice shields on the board, up to 450% damage
+    in total.
+  - Summons an Elf Minion for the caster and nearby allies with 20% HP and 20% attack
+    inherited from the caster.
+  - The target and nearby enemies get -15% defense, and a further -5% decrease per
+    each Ice shield on the board for 4 turns, up to -55% defense.
+  - The target and nearby enemies get -15% accuracy, and a further -5% decrease per
+    each Ice shield on the board for 4 turns, up to -55% accuracy.
+  types:
+  - Hit 3
+  - Elf Minion Summoner 3
+  - Defense Debuff 3
+  - Blind 3
+  passives:
+  - 'Frost on Minion Hit: Each hit from the Minions owned by the character inflicts
+    556 Frost damage over 4 turns.'
+  image: https://i.imgur.com/d7mkQaH.jpg
+  dtReleased: "2026-12-01"
+  dtModified: ""
+  fancy_name: Gnome Baker
+  aetherPower: rage
+  lb1:
+    power: 1475
+    attack: 1583
+    defense: 1507
+    health: 2676
+  lb2:
+    power: 1670
+    attack: 1811
+    defense: 1724
+    health: 3062
 ...

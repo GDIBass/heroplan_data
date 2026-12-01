@@ -34,4 +34,43 @@ lb2:
   attack: 786
   defense: 814
   health: 1710
+costume:
+  design: costume1
+  bonuses: 22/22/23/5
+  class: Monk
+  power: 806
+  attack: 763
+  defense: 793
+  health: 1659
+  skill: Spiced Present
+  effects:
+  - The caster steals 15% mana from the target. (After a character has received 5
+    direct mana additions from Special Skill during a single turn, all subsequent
+    direct mana additions done by Special Skills will have reduced power on that character.)
+  - Summons an Elf Minion with 10% HP and 10% attack inherited from the caster.
+  - The target receives a Gift Bomb. After 3 turns the Gift Bomb explodes and deals
+    550 damage to the target and nearby enemies. The Gift Bomb also explodes when
+    the target is defeated.
+  types:
+  - Mana Reduction 1
+  - Elf Minion Summoner Self
+  - Delayed Gift Bomb Debuff 1 damages 3
+  passives:
+  - 'Frost on Minion Hit: Each hit from the Minions owned by the character inflicts
+    288 Frost damage over 4 turns.'
+  image: https://i.imgur.com/aJqpHwK.jpg
+  dtReleased: "2026-12-01"
+  dtModified: ""
+  fancy_name: Gingerbread Artisan
+  aetherPower: bulwark
+  lb1:
+    power: 868
+    attack: 829
+    defense: 861
+    health: 1802
+  lb2:
+    power: 993
+    attack: 961
+    defense: 999
+    health: 2091
 ...
