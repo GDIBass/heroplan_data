@@ -1,0 +1,41 @@
+---
+name: Mauser
+source: peppermint
+family: nutcracker
+speed: Fast
+class: Ranger
+power: 548
+attack: 564
+defense: 538
+health: 964
+skill: Petal Slash
+effects:
+- Deals 400% damage to the target.
+- Summons 2 Toy Soldier Fiends for the target. (Toy Soldier Fiend absorbs healing.
+  It disappears after absorbing a healing amount equal to 5% of its target's max health.
+  Toy Soldier Fiend explodes after 3 turns, dealing 250 damage to its target. Each
+  Toy Soldier Fiend decreases its target's defense by -20%, down to -60%. This effect
+  can't be cleansed. Toy Soldier Fiend cannot be replaced by Mega Minions.)
+types:
+- Hit 1
+- Exploding 2x Toy Soldier Minion Summoner 1
+- Fiend with Defense Debuff
+passives:
+- 'Toymaker''s Siege: This character has +5% critical chance for each Toy Soldier
+  Minion owned by the allies and for each Toy Soldier Fiend owned by the enemies.'
+image: https://i.imgur.com/KcvlGQT.jpg
+dtReleased: "2026-12-01"
+dtModified: ""
+fancy_name: Madam Moserinks' Roseguard
+aetherPower: special_boost
+lb1:
+  power: 612
+  attack: 639
+  defense: 609
+  health: 1092
+lb2:
+  power: 741
+  attack: 790
+  defense: 753
+  health: 1350
+...

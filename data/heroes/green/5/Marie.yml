@@ -1,0 +1,45 @@
+---
+name: Marie
+source: peppermint
+family: nutcracker
+speed: Average
+class: Cleric
+power: 1380
+attack: 1390
+defense: 1472
+health: 2550
+skill: Midnight Miracle
+effects:
+- Summons a Toy Soldier Minion for each ally. (Toy Soldier Minion has 10% HP inherited
+  from the caster. Toy Soldier Minion explodes after 3 turns, dealing 700 damage to  a
+  random enemy. Each Toy Soldier Minion increases its owner's attack by +50%, up to
+  +150%. This effect can't be dispelled. Toy Soldier Minion cannot be replaced by
+  Mega Fiends.)
+- All allies' health is boosted by 130 HP for each Minion owned by the allies.
+- All allies are immune to new negative mana effects for 4 turns.
+- Cleanses status ailments from all allies.
+types:
+- Exploding Toy Soldier Minion Summoner All
+- Minion with Attack Buff
+- Boost Health All per Minion owned
+- Ailments Immunity All
+- Cleanser All
+passives:
+- 'Toymaker''s Siege: This character has +5% critical chance for each Toy Soldier
+  Minion owned by the allies and for each Toy Soldier Fiend owned by the enemies.'
+image: https://i.imgur.com/AreXIaa.jpg
+dtReleased: "2026-12-01"
+dtModified: ""
+fancy_name: Princess of the Golden Slipper
+aetherPower: boosted_regen
+lb1:
+  power: 1478
+  attack: 1498
+  defense: 1586
+  health: 2748
+lb2:
+  power: 1673
+  attack: 1714
+  defense: 1815
+  health: 3145
+...
