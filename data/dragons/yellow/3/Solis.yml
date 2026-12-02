@@ -8,12 +8,16 @@ attack: 9433
 defense: 9440
 health: 8637
 skill: Blessing of the Skies
+skillsObj:
+  special: ds_solis
+  passives: ""
+  assist: da_charringBlaze
 effects:
 - Recovers 3500 health for all allies.
 - All allies get +4000 attack with -25% accuracy for 4 turns.
 types:
 - Healer All
-- Attack Buff with Blind All
+- Attack Buff All with Blind
 spiritBonus:
   spiritClass: Cleric
   all:
@@ -36,5 +40,5 @@ assist:
   - All enemies receive 100 Burn damage over 5 turns.
 image: https://i.imgur.com/7nTJrtr.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

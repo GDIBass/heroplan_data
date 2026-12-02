@@ -2575,4 +2575,168 @@ da_searingBlaze:
     @hitAll#hit=350@
     @healerAll#heal=50@
     @attDebuffAll#debuff=-10%;turns=5@
+ds_krio:
+  key: ds_krio
+  title: Volcanic Shell
+  text: |-
+    @healerAll#heal=3500@
+    @attBuffAll#attBuff=+2000;attBuffTurns=5@
+    @moltenShieldAll#turns=5;dot=2000@
+da_charringBlaze:
+  key: da_charringBlaze
+  icon: /img/skills/assist_dragon_charring_blaze.webp
+  title: Charring Blaze
+  text: |-
+    @hitAll#hit=350@
+    @healerAll#heal=50@
+    @dotAll#dot=100;type=Burn;turns=5@
+ds_leafwind:
+  key: ds_leafwind
+  title: Leaf Blast
+  text: |-
+    @hit1#hit=225%@
+    @defDebuff1#def1=-1200;def1Turns=3@
+    @dodgeChance3#dodge3=+30%;dodge4Turns=3@
+defDebuff1:
+  key: defDebuff1
+  text: The target gets {def1} defense for {def1Turns} turns.
+  vars:
+    def1: -999
+    def1Turns: 3
+  types:
+  - Defense Debuff 1
+dodgeChance3:
+  key: dodgeChance3
+  text: The caster and nearby allies get {dodge3} chance to dodge attacks and Special
+    Skills for {dodge4Turns} turns.
+  vars:
+    dodge3: +30%
+    dodge4Turns: 3
+  types:
+  - Dodge Chance Buff 3
+ds_glimmerwing:
+  key: ds_glimmerwing
+  title: Shards of Sun
+  text: |-
+    @hitAll#hit=200%@
+    @blindAll#blindAll=-25%;blindAllTurns=5@
+    @hotSelf#healSelf=2500 HP;healSelfTurns=5@
+ds_kranio:
+  key: ds_kranio
+  title: Toxic Headbutt
+  text: |-
+    @dotAll#dot=4000;type=Poison;turns=5@
+    @manaGenDebuffAll#mana=-30%;turns=5@
+    @defDebuffSSAll#defDebuff=-1500;debuffTurns=5@
+ds_vesperi:
+  key: ds_vesperi
+  title: Breath of Darkness
+  text: |-
+    @hit1MinorAll#hit1=250%;hit2=125%@
+    @manaGenDebuff1MinorAll#mana1P=-30%;manaAllP=-15%;manaGTurns=4@
+manaGenDebuff1MinorAll:
+  key: manaGenDebuff1MinorAll
+  text: The target gets {mana1P} mana generation and all other enemies get {manaAllP}
+    mana generation for {manaGTurns} turns.
+  vars:
+    mana1P: -30%
+    manaAllP: -15%
+    manaGTurns: 4
+  types:
+  - Mana Generation Debuff All
+ds_rusty:
+  key: ds_rusty
+  title: Devastating Slash
+  text: |-
+    @hit3Minor#hit1=200%;hit2=150%@
+    @normalAttDmgDebuff1Minor2#dmgP1=+50%;dmgP2=+25%;turns=3@
+normalAttDmgDebuff1Minor2:
+  key: normalAttDmgDebuff1Minor2
+  text: The target receives {dmgP1} increased damage from normal attacks and nearby
+    enemies receive {dmgP2} damage from normal attacks for {turns} turns.
+  vars:
+    dmgP1: +99%
+    dmgP2: +99%
+    turns: 3
+  types:
+  - Increased Damage from normal Attack 3
+ds_sparky:
+  key: ds_sparky
+  title: Cursed Tail Whip
+  text: |-
+    @hit3#hit=180%@
+    @attackDebuff3#debuff3=-1500;debuff3Turns=3@
+    @dmgOnAilment3#extraDmg=1800;extraDmgTurns=3@
+dmgOnAilment3:
+  key: dmgOnAilment3
+  text: The target and nearby enemies receive {extraDmg} damage for each received
+    status ailment for {extraDmgTurns} turns.
+  vars:
+    extraDmg: 1800
+    extraDmgTurns: 3
+  types:
+  - Damage for new ailment 3
+ds_silva:
+  key: ds_silva
+  title: Gust of Restoration
+  text: |-
+    @healerAll#heal=2000@
+    @cleanserLatestAll#count=2@
+    @healerAllSSDmg#healSS=30%;healSSTurns=4@
+    @defBuffSSAll#ssBuff=+1300;buffTurns=4@
+healerAllSSDmg:
+  key: healerAllSSDmg
+  text: All allies heal for {healSS} of the damage dealt by their Special Skills for
+    {healSSTurns} turns.
+  vars:
+    healSS: 99%
+    healSSTurns: 4
+  types:
+  - Healer All on Damage Dealt by their SS
+ds_flumen:
+  key: ds_flumen
+  title: Icebound Howl
+  text: |-
+    @hitAll#hit=175%@
+    @dispelLatestAll#latest=2 buffs@
+ds_solis:
+  key: ds_solis
+  title: Blessing of the Skies
+  text: |-
+    @healerAll#heal=3500@
+    @attBuffAllWithBlind#attBuff=+4000;attBlind=-25%;turns=4@
+attBuffAllWithBlind:
+  key: attBuffAllWithBlind
+  text: All allies get {attBuff} attack with {attBlind} accuracy for {turns} turns.
+  vars:
+    attBuff: "+999"
+    attBlind: -25%
+    turns: 4
+  types:
+  - Attack Buff All with Blind
+ds_ardere:
+  key: ds_ardere
+  title: Volcanic Rush
+  text: |-
+    @hit1#hit=300%@
+    @manaReduct1#reduct1=15%@
+    @dot1#dot=3000;dotType=Burn;turns=3@
+ds_sting:
+  key: ds_sting
+  title: Blinding Stinger
+  text: |-
+    @hit1#hit=300%@
+    @blind1#blind1=-35%;blind1Turns=3@
+ds_leafy:
+  key: ds_leafy
+  title: Arctic Veil
+  text: |-
+    @healerAll#heal=2500@
+    @defBuffAll#def=+1500;turns=3@
+ds_croakster:
+  key: ds_croakster
+  title: Medicinal Drool
+  text: |-
+    @healerAll#heal=4000@
+    @cleanserLatestAll#count=3@
 ...

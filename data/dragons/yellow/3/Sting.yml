@@ -8,9 +8,14 @@ attack: 9626
 defense: 9552
 health: 8625
 skill: Blinding Stinger
+skillsObj:
+  special: ds_sting
+  passives: ""
+  assist: da_charringBlaze
 effects:
 - Deals 300% damage to the target.
-- The target gets -35% accuracy for 3 turns.
+- The target gets -35% accuracy for 3 turns. (Chance to miss also applies to offensive
+  Special Skills.)
 types:
 - Hit 1
 - Blind 1
@@ -36,5 +41,5 @@ assist:
   - All enemies receive 100 Burn damage over 5 turns.
 image: https://i.imgur.com/752PVZB.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...
