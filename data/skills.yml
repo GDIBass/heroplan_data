@@ -2739,4 +2739,28 @@ ds_croakster:
   text: |-
     @healerAll#heal=4000@
     @cleanserLatestAll#count=3@
+ds_snowy:
+  key: ds_snowy
+  title: Wings of Frost
+  text: |-
+    @hit3#hit=250%@
+    @attDebuff3UntilHealed#attDebuff3=-1500@
+    @dot3UntilHealed#dot3=500;dot3Type=Frost@
+attDebuff3UntilHealed:
+  key: attDebuff3UntilHealed
+  text: The target and nearby enemies get {attDebuff3} attack until they are healed
+    by a Special Skill.
+  vars:
+    attDebuff3: -999
+  types:
+  - Attack Debuff 3
+dot3UntilHealed:
+  key: dot3UntilHealed
+  text: The target and nearby enemies receive {dot3} {dot3Type} damage each turn until
+    they are healed by a Special Skill.
+  vars:
+    dot3: 999
+    dot3Type: Frost
+  types:
+  - Lasting DoT 3
 ...
