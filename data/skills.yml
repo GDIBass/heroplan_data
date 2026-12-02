@@ -397,16 +397,16 @@ da_shockingBlaze:
   text: |-
     @hitAll#hit=420@
     @healerAll#heal=220@
-    @maxHealthReductAll#reduce=460@
+    @maxHealthReductAll#reduce=460;extra=460;info_maxHealth.display=none@
     @defenseDebuffAll#defDebuff=-20%;turns=5@
 da_springBreath:
   key: da_springBreath
   icon: /img/skills/assist_dragon_spring_breath_blue.webp
   title: Spring Breath
-  text: |
+  text: |-
     @healerAll#heal=855@
     @hitAll#hit=400@
-    @manaGenBuffAll#manaP=+10%;turns=5@
+    @manaGenBuffAll#manaP=+10%;turns=5;info_manaGen.display=none@
 da_weakeningBlaze:
   key: da_weakeningBlaze
   icon: /img/skills/assist_dragon_weakening_blaze.webp
