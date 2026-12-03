@@ -47,4 +47,49 @@ lb2:
   attack: 1582
   defense: 1501
   health: 2786
+costume:
+  design: costume1
+  bonuses: 13/13/14/5
+  class: Rogue
+  power: 1378
+  attack: 1447
+  defense: 1384
+  health: 2570
+  skill: Hunter's Soulshot
+  effects:
+  - Attacks the target and nearby enemies with Frostfall Strike, dealing up to 1700
+    damage. Deals 40% more damage if the target is of the Fire element. This Special
+    Skill never misses its targets.
+  - The target and nearby enemies receive 900 Bleed damage over 3 turns.
+  - All damage the target and nearby enemies receive is increased by +10% for 3 turns.
+  types:
+  - Frostfall Strike 3
+  - DoT 3
+  - Damage Increased Debuff 3
+  passives:
+  - 'Resist Stealing: This character is immune to stealing and Ransacking.'
+  - 'Empowered Resist Frost: This character is immune to status ailments that deal
+    Frost damage and gains 10% mana each time they resist.'
+  - 'Arctic Core: The Arctic Core activates each time this character''s Special Skill
+    is cast:'
+  - ' * All enemies receive Corrosive Frost for 3 turns. With fully charged Arctic
+    Core, the Corrosive Frost deals 426 Frost damage and lowers the target''s attack
+    by -16% each turn. Deals extra damage against heroes with Minions or a Mega Minion.'
+  - ' * The Frost damage is scaled by the amount of charge in the Core. All charge
+    is exhausted when the Core is activated.'
+  image: https://i.imgur.com/Z0mjSXm.jpg
+  dtReleased: "2026-12-03"
+  dtModified: ""
+  fancy_name: Dwarven Spirit Hunter
+  aetherPower: special_armor
+  lb1:
+    power: 1475
+    attack: 1559
+    defense: 1491
+    health: 2770
+  lb2:
+    power: 1671
+    attack: 1784
+    defense: 1707
+    health: 3169
 ...
