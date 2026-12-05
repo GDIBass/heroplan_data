@@ -12,6 +12,8 @@ skill: Astral Myrrh
 effects:
 - Recovers 55% health for all allies.
 - All allies get +10% mana every time an enemy uses their Special skill during 5 turns.
+  (Mana is received at the end of a Special Skill. Mana will not be received if this
+  status effect is removed during a Special Skill.)
 - The caster steals 50% of any healing applied to all enemies for 5 turns.
 - All enemies get -40% attack for 5 turns.
 types:
@@ -25,7 +27,7 @@ passives:
   all other allies.'
 image: https://i.imgur.com/K8e9yy9.jpg
 dtReleased: "2024-08-19"
-dtModified: "2026-05-13"
+dtModified: "2026-12-05"
 fancy_name: Astral Elf Incense Master
 aetherPower: heal_increase
 lb1:
