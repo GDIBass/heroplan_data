@@ -22,13 +22,13 @@ dtModified: "2026-05-04"
 fancy_name: Northern Sentinel
 aetherPower: defense_up
 lb1:
-  power: 530
-  attack: 500
+  power: 529
+  attack: 499
   defense: 592
-  health: 888
+  health: 887
 lb2:
   power: 639
-  attack: 618
+  attack: 617
   defense: 732
   health: 1097
 costume:
