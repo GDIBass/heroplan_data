@@ -75,7 +75,8 @@ costume:
     Core charge is exhausted.'
   image: https://i.imgur.com/rqt22OG.jpg
   dtReleased: "2026-11-07"
-  dtModified: ""
+  dtModified: "2026-12-04"
+  fancy_name: Devout Owl Construct
   aetherPower: fiend_resist
   lb1:
     power: 610

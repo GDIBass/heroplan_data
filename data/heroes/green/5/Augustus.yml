@@ -31,11 +31,11 @@ aetherPower: heal_increase
 lb1:
   power: 907
   attack: 854
-  defense: 912
-  health: 1633
+  defense: 911
+  health: 1634
 lb2:
-  power: 1020
-  attack: 977
+  power: 1021
+  attack: 978
   defense: 1043
   health: 1869
 ...

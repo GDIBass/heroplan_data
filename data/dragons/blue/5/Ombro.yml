@@ -8,13 +8,17 @@ attack: 14438
 defense: 14261
 health: 12669
 skill: Fracturing Shards
+skillsObj:
+  special: ds_ombro
+  passives: ""
+  assist: da_crashingBlaze
 effects:
 - Deals 300% damage to the target.
 - The target gets -4400 defense, and a further -150 defense every time they are hit
   for 3 turns, up to -5900 defense.
 types:
 - Hit 1
-- Defense Debuff 1
+- Decreasing Defense Debuff 1
 spiritBonus:
   spiritClass: Druid
   all:
@@ -37,5 +41,5 @@ assist:
   - All enemies receive 500 Burn damage over 5 turns.
 image: https://i.imgur.com/s7skzN4.jpg
 dtReleased: "2025-04-15"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

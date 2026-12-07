@@ -1,19 +1,24 @@
 ---
 name: Croakster
 fancy_name: Winged Amphibian
-source: season1
+source: dragon1
 speed: Slow
 power: 7721
 attack: 9411
 defense: 9451
 health: 8655
 skill: Medicinal Drool
+skillsObj:
+  special: ds_croakster
+  passives: ""
+  assist: da_resuscitatingBreath#heal=300;hit=100
 effects:
 - Recovers 4000 health for all allies.
-- Cleanses 3 status ailments from all allies.
+- Cleanses 3 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 types:
 - Healer All
-- Cleanser All
+- Cleanse Latest 3 Ailments All
 spiritBonus:
   spiritClass: Cleric
   all:
@@ -36,5 +41,5 @@ assist:
   - All allies regenerate 100 HP over 5 turns.
 image: https://i.imgur.com/9iUOcdF.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

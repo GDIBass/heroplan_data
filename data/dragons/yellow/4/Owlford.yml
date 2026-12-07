@@ -1,19 +1,23 @@
 ---
 name: Owlford
 fancy_name: Winged Protector
-source: season1
+source: dragon1
 speed: Average
 power: 9524
 attack: 11734
 defense: 12085
 health: 10313
 skill: Wings of Recovery
+skillsObj:
+  special: ds_owlford
+  passives: ""
+  assist: da_revitalizingBreath#hit=200;heal=500;hot=150 HP
 effects:
 - Recovers 5500 health for all allies.
-- Dispels 2 buffs from all enemies.
+- Dispels 2 buffs from all enemies. (The latest buffs are dispelled first.)
 types:
 - Healer All
-- Dispeller All
+- Dispel Latest 2 buffs All
 spiritBonus:
   spiritClass: Cleric
   all:
@@ -36,5 +40,5 @@ assist:
   - All allies regenerate 150 HP over 5 turns.
 image: https://i.imgur.com/B4bebKJ.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

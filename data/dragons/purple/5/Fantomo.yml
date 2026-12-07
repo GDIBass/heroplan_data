@@ -8,6 +8,10 @@ attack: 15229
 defense: 15311
 health: 13598
 skill: Orchestra of Candles
+skillsObj:
+  special: ds_fantomo
+  passives: ""
+  assist: da_autumnBlaze
 effects:
 - Deals 300% damage to the target and 110% damage to all other enemies.
 - The target gets -3500 defense against Dark and all other enemies get -1050 defense
@@ -36,8 +40,8 @@ assist:
   - Recovers 200 health for all allies.
   - All enemies receive 1100 Burn damage over 5 turns.
   - All enemies get -15% defense, and a further -1% decrease every time they are hit
-    during 5 turns, up to -25% defense.
+    for 5 turns, up to -25% defense.
 image: https://i.imgur.com/0Ls4pkK.jpg
 dtReleased: "2025-10-28"
-dtModified: ""
+dtModified: "2026-12-03"
 ...

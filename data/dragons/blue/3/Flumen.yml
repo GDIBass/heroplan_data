@@ -1,19 +1,23 @@
 ---
 name: Flumen
 fancy_name: River Dragonling
-source: season1
+source: dragon1
 speed: Average
 power: 7822
 attack: 9602
 defense: 9625
 health: 8552
 skill: Icebound Howl
+skillsObj:
+  special: ds_flumen
+  passives: ""
+  assist: da_charringBlaze
 effects:
 - Deals 175% damage to all enemies.
-- Dispels 2 buffs from all enemies.
+- Dispels 2 buffs from all enemies. (The latest buffs are dispelled first.)
 types:
 - Hit All
-- Dispeller All
+- Dispel Latest 2 buffs All
 spiritBonus:
   spiritClass: Wizard
   all:
@@ -36,5 +40,5 @@ assist:
   - All enemies receive 100 Burn damage over 5 turns.
 image: https://i.imgur.com/N13FB8d.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

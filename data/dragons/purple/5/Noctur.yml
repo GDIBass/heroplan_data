@@ -1,19 +1,23 @@
 ---
 name: Noctur
 fancy_name: Blade Wing Dragon
-source: season1
+source: dragon1
 speed: Fast
 power: 10923
 attack: 13705
 defense: 13637
 health: 11985
 skill: Wings of Laceration
+skillsObj:
+  special: ds_noctur
+  passives: ""
+  assist: da_dampeningBlaze
 effects:
 - Deals 250% damage to the target and 150% damage to all other enemies.
-- Dispels 1 buff from all enemies.
+- Dispels 1 buff from all enemies. (The latest buffs are dispelled first.)
 types:
 - Hit All
-- Dispeller All
+- Dispel Latest 1 buff All
 spiritBonus:
   spiritClass: Barbarian
   all:
@@ -36,5 +40,5 @@ assist:
   - All enemies get -10% mana generation for 5 turns.
 image: https://i.imgur.com/3oqDF0B.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

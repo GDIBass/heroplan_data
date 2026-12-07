@@ -11,7 +11,7 @@ health: 2263
 skill: Polestar Expedition
 effects:
 - Deals 850% damage to the target.
-- The target receives 100% damage for all the damage their allies receive for 5 turns.
+- For 5 turns, the target receives 100% damage for all the damage their allies.
 - 'Growth: All allies get 660 attack.'
 - All allies get +35% mana generation for 5 turns. (Affects only mana generated from
   matching shields or mana gained by the defense team at the end of their turn.)
@@ -28,7 +28,7 @@ passives:
 - 'Perfect Accuracy: This character''s Special Skill never misses its targets.'
 image: https://i.imgur.com/4wffxly.jpg
 dtReleased: "2025-08-24"
-dtModified: "2026-11-02"
+dtModified: "2026-12-05"
 fancy_name: Astral Dwarf Cartographer
 aetherPower: damage_reduction
 lb1:

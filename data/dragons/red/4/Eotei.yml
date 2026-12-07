@@ -1,17 +1,24 @@
 ---
 name: Eotei
 fancy_name: Deep Sea Wyvern
-source: season1
+source: dragon1
 speed: Slow
 power: 9525
 attack: 11833
 defense: 12040
 health: 10165
 skill: Corals of Nourishment
+skillsObj:
+  special: ds_eotei
+  passives: ""
+  assist: da_revitalizingBreath#hit=200;heal=500;hot=150 HP
 effects:
 - Recovers 6500 health for all allies.
-- All allies get +30% mana generation for 5 turns.　
-- All allies get Molten Shield for 5 turns.
+- All allies get +30% mana generation for 5 turns. (Affects only mana generated from
+  matching shields or mana gained by the defense team at the end of their turn.)
+- 'All allies get Molten Shield for 5 turns. (Molten Shield: Each time the owner of
+  this status effect receives damage from an enemy Special Skill, the attacker receives
+  3500 Burn damage over 5 turns.)'
 types:
 - Healer All
 - Mana Generation Buff All
@@ -38,5 +45,5 @@ assist:
   - All allies regenerate 150 HP over 5 turns.
 image: https://i.imgur.com/pWtFJLw.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

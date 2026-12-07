@@ -1,13 +1,17 @@
 ---
 name: Leafwind
 fancy_name: Leaf Dragonling
-source: season1
+source: dragon1
 speed: Fast
 power: 7621
 attack: 9280
 defense: 9279
 health: 8608
 skill: Leaf Blast
+skillsObj:
+  special: ds_leafwind
+  passives: ""
+  assist: da_resuscitatingBreath#heal=300;hit=100
 effects:
 - Deals 225% damage to the target.
 - The target gets -1200 defense for 3 turns.
@@ -16,7 +20,7 @@ effects:
 types:
 - Hit 1
 - Defense Debuff 1
-- Dodge Buff 3
+- Dodge Chance Buff 3
 spiritBonus:
   spiritClass: Druid
   all:
@@ -39,5 +43,5 @@ assist:
   - All allies regenerate 100 HP over 5 turns.
 image: https://i.imgur.com/jtSfi8k.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

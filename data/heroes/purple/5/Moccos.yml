@@ -1,0 +1,44 @@
+---
+name: Moccos
+source: knights
+family: boar
+speed: Fast
+class: Monk
+power: 1379
+attack: 1450
+defense: 1435
+health: 2467
+skill: Boar Barrage
+effects:
+- Deals 350% damage to all enemies starting from the left edge of the enemy formation.
+  The damage is reduced on each consecutive hit. (This damage is reduced by 10% on
+  each consecutive hit.)
+- All enemies get -35% defense for 3 turns.
+- All enemies are immune to new status effect buffs. This effect lasts until 1 buff
+  has been resisted.
+types:
+- Hit All
+- Defense Debuff All
+- 1 buff Immunity Debuff All
+passives:
+- 'Hinder Mana: Reduces the amount of mana increased by Special Skills, Passive Skills,
+  family bonuses and status effects by -80%. The effect applies to all enemies in
+  the battle.'
+- 'Extend Ailment Duration: When this character casts their Special Skill, the duration
+  of all ailments on all enemies is increased by 1 turn.'
+image: https://i.imgur.com/NWHX880.jpg
+dtReleased: "2026-12-03"
+dtModified: ""
+fancy_name: Guardian Boar of Bristle Woods
+aetherPower: rage
+lb1:
+  power: 1477
+  attack: 1563
+  defense: 1546
+  health: 2659
+lb2:
+  power: 1672
+  attack: 1788
+  defense: 1769
+  health: 3042
+...

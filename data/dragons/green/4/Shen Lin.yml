@@ -1,21 +1,26 @@
 ---
 name: Shen Lin
 fancy_name: Forest Serpent
-source: season1
+source: dragon1
 speed: Slow
 power: 9522
 attack: 11781
 defense: 12038
 health: 10275
 skill: Breath of Life
+skillsObj:
+  special: ds_shenlin
+  passives: ""
+  assist: da_revitalizingBreath#hit=200;heal=500;hot=150 HP
 effects:
 - Recovers 6500 health for all allies.
-- Cleanses 3 status ailments from all allies.　
-- All allies get +2400 defense against Special Skill for 5 turns.
+- Cleanses 3 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
+- All allies get +2400 defense against Special Skills for 5 turns.
 types:
 - Healer All
-- Cleanser All
-- Defense Buff All
+- Cleanse Latest 3 Ailments All
+- SS Defense Buff All
 spiritBonus:
   spiritClass: Wizard
   all:
@@ -38,5 +43,5 @@ assist:
   - All allies regenerate 150 HP over 5 turns.
 image: https://i.imgur.com/y7zLp85.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

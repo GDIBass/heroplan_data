@@ -8,14 +8,19 @@ attack: 14166
 defense: 14226
 health: 12353
 skill: Eye of the Storm
+skillsObj:
+  special: ds_stormcaller
+  passives: ""
+  assist: da_blazingStorm#hit=400;heal=200;dot=1250
 effects:
 - Deals 280% damage to the target.
 - The target receives 750-2250 Lightning damage each turn for 3 turns. If the target
-  is defeated by Lightning damage, all enemies receive 3500 damage.　(The amount of
+  is defeated by Lightning damage, all enemies receive 3500 damage. (The amount of
   damage dealt is randomized each turn.)
 types:
 - Hit 1
-- Random Damage 1
+- DoT 1
+- Damage All if defeated by DoT
 spiritBonus:
   spiritClass: Ranger
   all:
@@ -39,5 +44,5 @@ assist:
   - Dispels buffs from all enemies.
 image: https://i.imgur.com/fQ0UGp8.jpg
 dtReleased: "2025-03-04"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

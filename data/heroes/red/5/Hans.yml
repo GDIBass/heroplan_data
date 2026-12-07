@@ -1,0 +1,45 @@
+---
+name: Hans
+source: peppermint
+family: nutcracker
+speed: Fast
+class: Fighter
+power: 1380
+attack: 1452
+defense: 1431
+health: 2476
+skill: Midnight Barrage
+effects:
+- Deals 380% damage to the target and nearby enemies.
+- Summons a Toy Soldier Fiend for the target and nearby enemies. (Toy Soldier Fiend
+  absorbs healing. It disappears after absorbing a healing amount equal to 20% of
+  its target's max health. Toy Soldier Fiend explodes after 3 turns, dealing 700 damage
+  to its target. Each Toy Soldier Fiend decreases its target's defense by -20%, down
+  to -60%. This effect can't be cleansed. Toy Solider Fiend cannot be replaced by
+  Mega Minions.)
+- All enemies who own a Minion or a Fiend receives 534 Frost damage over 3 turns.
+types:
+- Hit 3
+- Exploding Toy Soldier Fiend Summoner 3
+- Fiend with Defense Debuff
+- DoT on each Minion owner
+- DoT on each Fiend owner
+passives:
+- 'Toymaker''s Siege: This character has +5% critical chance for each Toy Soldier
+  Minion owned by the allies and for each Toy Soldier Fiend owned by the enemies.'
+image: https://i.imgur.com/CEyRpMt.jpg
+dtReleased: "2026-12-01"
+dtModified: ""
+fancy_name: The Nutcracker Prince
+aetherPower: dodge
+lb1:
+  power: 1478
+  attack: 1565
+  defense: 1542
+  health: 2669
+lb2:
+  power: 1673
+  attack: 1790
+  defense: 1765
+  health: 3054
+...

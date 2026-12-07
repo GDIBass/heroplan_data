@@ -1,0 +1,41 @@
+---
+name: Flurry
+source: christmas
+family: christmas
+speed: Average
+class: Ranger
+power: 1378
+attack: 1400
+defense: 1458
+health: 2537
+skill: Snowball Incoming!
+effects:
+- Deals 500% damage to the target.
+- The caster gets Taunt that prevents enemies from using Special Skills on the caster
+  allies for 3 turns.
+- The caster counterattacks with 100% of the damage received for 3 turns.
+- Summons a Snowsprite Minion with 20% HP and 20% attack inherited from the caster.
+types:
+- Hit 1
+- Taunt
+- Counterattack Self
+- Snowsprite Minion Summoner Self
+passives:
+- 'Frost on Minion Hit: Each hit from the Minions owned by the character inflicts
+  532 Frost damage over 4 turns.'
+image: https://i.imgur.com/tkG2BMi.jpg
+dtReleased: "2026-12-01"
+dtModified: ""
+fancy_name: Mischievous Snowman
+aetherPower: taunt
+lb1:
+  power: 1475
+  attack: 1509
+  defense: 1571
+  health: 2734
+lb2:
+  power: 1670
+  attack: 1726
+  defense: 1798
+  health: 3129
+...

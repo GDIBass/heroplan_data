@@ -8,14 +8,18 @@ attack: 9595
 defense: 9560
 health: 8750
 skill: Sticky Tongue
+skillsObj:
+  special: ds_phebix
+  passives: ""
+  assist: da_dampeningBlaze#hit=370;heal=50
 effects:
 - Deals 300% damage to the target.
 - Steals 2 random dispellable buffs from the target to the caster.
-- The caster steals 50% of any healing apllied to the target for 4 turns.
+- The caster steals 50% of any healing applied to the target for 4 turns.
 types:
 - Hit 1
-- Steal 2 Buff 1
-- Steal Healing 1
+- Steals 2 random Buffs 1
+- Healing Steal 1
 spiritBonus:
   spiritClass: Ranger
   all:
@@ -38,5 +42,5 @@ assist:
   - All enemies get -10% mana generation for 5 turns.
 image: https://i.imgur.com/lMcBsAM.jpg
 dtReleased: "2026-03-17"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

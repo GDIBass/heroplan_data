@@ -1,20 +1,26 @@
 ---
 name: Luminare
 fancy_name: Luminescent Dragonling
-source: season1
+source: dragon1
 speed: Fast
 power: 9321
 attack: 11620
 defense: 11441
 health: 10434
 skill: Luminescent Electrocution
+skillsObj:
+  special: ds_luminare
+  passives: ""
+  assist: da_fieryBlaze
 effects:
 - Deals 185% damage to the target and nearby enemies.
-- Dispels 1 buff from the target and nearby enemies.　
+- Dispels 1 buff from the target and nearby enemies. (The latest buffs are dispelled
+  first.)
 - The target and nearby enemies receive 330-990 Lightning damage each turn for 4 turns.
+  (The amount of damage dealt is randomized each turn.)
 types:
 - Hit 3
-- Dispeller 3
+- Dispel Latest 1 buff 3
 - DoT 3
 spiritBonus:
   spiritClass: Monk
@@ -35,8 +41,8 @@ assist:
   effects:
   - Deals 550 damage to all enemies.
   - Recovers 100 health for all allies.
-  - All allies receive 150 Burn damage over 5 turns.
+  - All enemies receive 150 Burn damage over 5 turns.
 image: https://i.imgur.com/0JJTgBa.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

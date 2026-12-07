@@ -8,8 +8,12 @@ attack: 14426
 defense: 14549
 health: 12837
 skill: Bites of Disorientation
+skillsObj:
+  special: ds_regium
+  passives: ""
+  assist: da_breathBulwark
 effects:
-- Deals 180% damage 6 random enemies.
+- Deals 180% damage to 6 random enemies.
 - All enemies get -35% accuracy for 5 turns. (Chance to miss also applies to offensive
   Special Skills.)
 types:
@@ -34,8 +38,9 @@ assist:
   effects:
   - Recovers 850 health for all allies.
   - Deals 400 damage to all enemies.
-  - All allies are immune to buff dispels and reallocations for 5 turns.
+  - All allies are immune to buff dispels and reallocations for 5 turns. (The immunity
+    also includes this effect itself. Also includes Ransack.)
 image: https://i.imgur.com/iYFdj4k.jpg
 dtReleased: "2025-05-15"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

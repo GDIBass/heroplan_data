@@ -1,16 +1,20 @@
 ---
 name: Kranio
 fancy_name: Flying Skull Collector
-source: season1
+source: dragon1
 speed: Slow
 power: 7823
 attack: 9625
 defense: 9532
 health: 8681
 skill: Toxic Headbutt
+skillsObj:
+  special: ds_kranio
+  passives: ""
+  assist: da_charringBlaze
 effects:
 - All enemies receive 4000 Poison damage over 5 turns.
-- All enemies get -30% mana generation for 5 turns.　
+- All enemies get -30% mana generation for 5 turns.
 - All enemies get -1500 defense against Special Skills for 5 turns.
 types:
 - DoT All
@@ -38,5 +42,5 @@ assist:
   - All enemies receive 100 Burn damage over 5 turns.
 image: https://i.imgur.com/TEivHXA.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

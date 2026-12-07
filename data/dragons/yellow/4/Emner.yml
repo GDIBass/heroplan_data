@@ -8,15 +8,19 @@ attack: 11954
 defense: 11825
 health: 10320
 skill: Spectacular Bite
+skillsObj:
+  special: ds_emner
+  passives: ""
+  assist: da_pacifyingBreath#hit=200;heal=100;hot=400 HP;def=+15%
 effects:
 - Deals 320% damage to the target.
 - Dispels 2 buffs from the target. (The latest buffs are dispelled first.)
 - The target can't get their status ailments cleansed or reallocated by Special Skills
-  for 3 turns. (This effect also prevents cleansing and reallocating itself.)
+  for 3 turns. (This effect also prevents cleansing and reallocating of itself.)
 types:
 - Hit 1
-- Dispels 2 Buff 1
-- Cleanse Immunity 1
+- Dispel Latest 2 buffs 1
+- Cleanse Immunity Debuff 1
 spiritBonus:
   spiritClass: Wizard
   all:
@@ -40,5 +44,5 @@ assist:
   - All allies get +15% defense for 5 turns.
 image: https://i.imgur.com/guUUsYc.jpg
 dtReleased: "2026-02-03"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

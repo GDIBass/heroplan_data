@@ -1,6 +1,6 @@
 ---
 name: Cappix
-fancy_name: "Equadraco of the Reef"
+fancy_name: Equadraco of the Reef
 source: ancientUnderroot
 speed: Average
 power: 7835
@@ -8,6 +8,10 @@ attack: 9777
 defense: 9395
 health: 8663
 skill: Draconic Tide
+skillsObj:
+  special: ds_cappix
+  passives: ""
+  assist: da_blazeTorment#hit=350;heal=50;reduce=10%
 effects:
 - Deals 180% damage to all enemies.
 - All enemies receive 2240 Water damage over 4 turns.
@@ -34,10 +38,10 @@ spiritBonus:
 assist:
   name: Blaze of Torment
   effects:
-  - Deals 350  damage to all enemies.
+  - Deals 350 damage to all enemies.
   - Recovers 50 health for all allies.
   - Reduces the mana of all enemies by 10%.
 image: https://i.imgur.com/AAkewhx.jpg
 dtReleased: "2026-07-07"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

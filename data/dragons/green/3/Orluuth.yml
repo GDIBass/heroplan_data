@@ -8,10 +8,14 @@ attack: 9771
 defense: 9399
 health: 8707
 skill: Omenglide
+skillsObj:
+  special: ds_orluuth
+  passives: ""
+  assist: da_woundingBlaze#hit=360;heal=60;debuff=-10%
 effects:
 - Deals 190% damage to the target and nearby enemies.
 - Reduces max health of the target and nearby enemies by 1500. The effect is stronger
-  against targets with boosted health. (Max health can't get lower than 30 of the
+  against targets with boosted health. (Max health can’t get lower than 30% of the
   original max health. Any boosted health is reduced by an additional 1500.)
 - Boosts health of the caster by 1700. Boosted health can exceed max HP.
 types:
@@ -37,8 +41,8 @@ assist:
   effects:
   - Deals 360 damage to all enemies.
   - Recovers 60 health for all allies.
-  - All enemies get -10% decrease of any healing received for 5 turns.
+  - All enemies get -10% decrease for any healing received for 5 turns.
 image: https://i.imgur.com/25lBwIU.jpg
 dtReleased: "2026-10-13"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

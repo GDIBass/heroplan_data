@@ -1,0 +1,49 @@
+---
+name: Coronzom
+source: astral
+family: astraldemons
+speed: Slow
+class: Monk
+power: 1379
+attack: 1437
+defense: 1446
+health: 2474
+skill: Astral Reckoning
+effects:
+- Dispels buffs from all enemies.
+- Deals 450% damage to all enemies.
+- Deals additional 10% damage per removed status effect, up to 550% damage in total.
+- All enemies become afflicted with an Astral Orb.
+- While afflicted with the Astral Orb, the owner can't gain new status effect buffs.
+- Astral Orb explodes in 3 turns dealing 500 damage to their owner.
+- If the Astral Orb is cleansed, the owner receives Resonance for 3 turns. Each turn,
+  Resonance deals 485 damage to the afflicted enemy and 242 damage to nearby enemies.
+  (If an Astral Orb is replaced by a new Astral Orb, it explodes. This effect can
+  happen up to 2 times per turn.)
+types:
+- Dispeller All
+- Hit All
+- Exploding Astral Orb All
+- Buff Immunity Debuff Orb
+passives:
+- 'Hinder Mana: Reduces the amount of mana increased by Special Skills, Passive Skills,
+  family bonuses and status effects by -80%. The effect applies to all enemies in
+  the battle.'
+- 'Resist Mana Reduction: This character is immune to mana reductions.'
+- 'Perfect Accuracy: This character''s Special Skill never misses its targets.'
+image: https://i.imgur.com/Rok5582.jpg
+dtReleased: "2026-12-05"
+dtModified: ""
+fancy_name: Astral Demon Arbiter
+aetherPower: regen
+lb1:
+  power: 1476
+  attack: 1549
+  defense: 1558
+  health: 2666
+lb2:
+  power: 1671
+  attack: 1772
+  defense: 1783
+  health: 3051
+...

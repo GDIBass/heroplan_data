@@ -16,7 +16,7 @@ effects:
   allies for 3 turns.
 - The caster gets +44% defense, and a further 10% increase every time they are hit
   during 3 turns, up to +94% defense. This effect can't be dispelled.
-- All allies get +50% attack for 3 turns
+- All allies get +50% attack for 3 turns.
 types:
 - Summoner All
 - Taunt
@@ -24,7 +24,7 @@ types:
 - Attack Buff All
 image: https://i.imgur.com/9L71cZ8.jpg
 dtReleased: "2020-12-01"
-dtModified: "2026-05-15"
+dtModified: "2026-12-05"
 fancy_name: Holiday Ghoul
 aetherPower: taunt
 lb1:
@@ -53,7 +53,7 @@ costume:
     allies for 3 turns.
   - The caster gets +30% defense for 3 turns.
   - All allies get +45% attack, and a further 20% increase every time they are hit
-    during 3 turns.
+    during 3 turns, up to +145% attack.
   types:
   - Summoner All
   - Taunt
@@ -64,7 +64,7 @@ costume:
     Frost damage over 4 turns.'
   image: https://i.imgur.com/fkiwdOj.jpg
   dtReleased: "2021-12-01"
-  dtModified: "2026-05-15"
+  dtModified: "2026-12-05"
   fancy_name: Holiday Prankster
   aetherPower: dodge
   lb1:

@@ -1,16 +1,20 @@
 ---
 name: Leafy
 fancy_name: Polar Droplet
-source: season1
+source: dragon1
 speed: Fast
 power: 7624
 attack: 9280
 defense: 9300
 health: 8592
 skill: Arctic Veil
+skillsObj:
+  special: ds_leafy
+  passives: ""
+  assist: da_resuscitatingBreath#heal=300;hit=100
 effects:
 - Recovers 2500 health for all allies.
-- All alllies get +1500 defense for 3 turns.
+- All allies get +1500 defense for 3 turns.
 types:
 - Healer All
 - Defense Buff All
@@ -36,5 +40,5 @@ assist:
   - All allies regenerate 100 HP over 5 turns.
 image: https://i.imgur.com/cHoYAXL.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

@@ -1,19 +1,24 @@
 ---
 name: Nightwing
 fancy_name: Mystic Owl
-source: season1
+source: dragon1
 speed: Average
 power: 9422
 attack: 11664
 defense: 11810
 health: 10311
 skill: Crescent Moon Strike
+skillsObj:
+  special: ds_nightwing
+  passives: ""
+  assist: da_fieryBlaze
 effects:
 - Deals 350% damage to the target.
-- Cleanses 1 status ailment from all allies.
+- Cleanses 1 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 types:
 - Hit 1
-- Cleanser All
+- Cleanse Latest 1 Ailments All
 spiritBonus:
   spiritClass: Wizard
   all:
@@ -36,5 +41,5 @@ assist:
   - All enemies receive 150 Burn damage over 5 turns.
 image: https://i.imgur.com/l950PqG.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

@@ -8,15 +8,19 @@ attack: 11970
 defense: 11819
 health: 10309
 skill: Calcifying Breath
+skillsObj:
+  special: ds_marzul
+  passives: ""
+  assist: da_blazeTorment#hit=550;heal=100;reduce=15%
 effects:
 - Deals 230% damage to the target and 120% damage to nearby enemies.
-- Dispels 1 buff from the target. (The latest buff is dispelled first.)
+- Dispels 1 buff from the target. (The latest buffs are dispelled first.)
 - After 1 turn the target gets Paralyzed for 2 turns. (Paralyzed enemies can't attack
   or gain mana and receive +50% increased damage. Once Paralyzed, the effect can't
   be cleansed. Bosses, Titans and Mythic Titans are not affected by this status effect.)
 types:
 - Hit 3
-- Dispel latest 1
+- Dispel Latest 1 buff 1
 - Delayed Paralyze 1
 spiritBonus:
   spiritClass: Cleric
@@ -40,5 +44,5 @@ assist:
   - Reduces the mana of all enemies by 15%.
 image: https://i.imgur.com/GW254Jd.jpg
 dtReleased: "2026-04-14"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

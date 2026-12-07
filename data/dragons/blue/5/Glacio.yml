@@ -1,20 +1,24 @@
 ---
 name: Glacio
 fancy_name: Arctic Dragon
-source: season1
+source: dragon1
 speed: Average
 power: 11103
 attack: 13841
 defense: 14071
 health: 12067
 skill: Arctic Breeze
+skillsObj:
+  special: ds_glacio
+  passives: ""
+  assist: da_fortifyingFlame
 effects:
 - Recovers 6000 health for all allies.
-- Dispels 2 buffs from all enemies.　
+- Dispels 2 buffs from all enemies. (The latest buffs are dispelled first.)
 - All allies get +3400 defense for 4 turns.
 types:
 - Healer All
-- Dispeller
+- Dispel Latest 2 buffs All
 - Defense Buff All
 spiritBonus:
   spiritClass: Cleric
@@ -38,5 +42,5 @@ assist:
   - All allies get +30% defense against Special Skills for 5 turns.
 image: https://i.imgur.com/qmMHBC1.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

@@ -30,4 +30,41 @@ lb2:
   attack: 980
   defense: 985
   health: 1726
+costume:
+  design: costume1
+  bonuses: 79/79/80/5
+  class: Fighter
+  power: 1378
+  attack: 1426
+  defense: 1433
+  health: 2523
+  skill: Fierce Bolts
+  effects:
+  - Blocks Talent Skill activation for all enemies for 6 turns.
+  - Deals 280% damage to all enemies.
+  - All enemies get -24% defense against Fire for 6 turns.
+  types:
+  - Talent Activation Block All
+  - Hit All
+  - Elemental Defense Debuff All
+  passives:
+  - 'Increased Status Effect Duration: Chance to increase the duration of cast status
+    effects'
+  - ' * +1 turn:  75%'
+  - ' * +2 turns: 25%'
+  image: https://i.imgur.com/KMzYTXY.jpg
+  dtReleased: "2026-12-03"
+  dtModified: ""
+  fancy_name: Firebrand of the Castle
+  aetherPower: regen
+  lb1:
+    power: 1475
+    attack: 1537
+    defense: 1544
+    health: 2719
+  lb2:
+    power: 1670
+    attack: 1758
+    defense: 1767
+    health: 3111
 ...

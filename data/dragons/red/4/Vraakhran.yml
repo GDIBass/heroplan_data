@@ -8,6 +8,10 @@ attack: 12196
 defense: 11683
 health: 10111
 skill: Talonrend
+skillsObj:
+  special: ds_vraakhran
+  passives: ""
+  assist: da_blazeTorment#hit=560;heal=110;reduce=15%
 effects:
 - Deals 240% damage to the target and nearby enemies.
 - The target and nearby enemies receive 3520 Bleed damage over 4 turns.
@@ -15,7 +19,7 @@ effects:
 types:
 - Hit 3
 - DoT 3
-- Dodge Chance Self
+- Dodge SS Chance Buff Self
 spiritBonus:
   spiritClass: Barbarian
   all:
@@ -38,5 +42,5 @@ assist:
   - Reduces the mana of all enemies by 15%.
 image: https://i.imgur.com/vp4PFbT.jpg
 dtReleased: "2026-09-29"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

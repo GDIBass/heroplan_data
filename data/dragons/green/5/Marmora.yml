@@ -1,21 +1,26 @@
 ---
 name: Marmora
 fancy_name: Sentinel of Serpent Mountain
-source: season1
+source: dragon1
 speed: Average
 power: 11105
 attack: 13867
 defense: 14016
 health: 12123
 skill: Emerald Wind
+skillsObj:
+  special: ds_marmora
+  passives: ""
+  assist: da_cleansingFlame#hot=500 HP
 effects:
 - Recovers 6500 health for all allies.
-- Cleanses 2 status ailments from all allies.　
+- Cleanses 2 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 - All allies get +3400 defense against Special Skills for 4 turns.
 types:
-- Healer
-- Cleanser
-- SS Defense Buff
+- Healer All
+- Cleanse Latest 2 Ailments All
+- SS Defense Buff All
 spiritBonus:
   spiritClass: Monk
   all:
@@ -39,5 +44,5 @@ assist:
   - Cleanses status ailments from all allies.
 image: https://i.imgur.com/t30UdIc.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-11-30"
 ...

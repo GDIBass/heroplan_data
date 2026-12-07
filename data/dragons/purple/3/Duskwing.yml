@@ -8,6 +8,10 @@ attack: 9593
 defense: 9559
 health: 8745
 skill: Sonic Roar
+skillsObj:
+  special: ds_duskwing
+  passives: ""
+  assist: da_blindingBlaze#hit=350;heal=50;blindAll=-10%
 effects:
 - Deals 300% damage to the target.
 - The target gets -2300 defense against Dark for 4 turns.
@@ -39,5 +43,5 @@ assist:
   - All enemies get -10% accuracy for 5 turns.
 image: https://i.imgur.com/RSpWZA7.jpg
 dtReleased: "2025-11-21"
-dtModified: ""
+dtModified: "2026-12-01"
 ...

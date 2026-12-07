@@ -1,13 +1,17 @@
 ---
 name: Snowy
 fancy_name: Ice Dragonling
-source: season1
+source: dragon1
 speed: Slow
 power: 7725
 attack: 9463
 defense: 9463
 health: 8530
 skill: Wings of Frost
+skillsObj:
+  special: ds_snowy
+  passives: ""
+  assist: da_charringBlaze
 effects:
 - Deals 250% damage to the target and nearby enemies.
 - The target and nearby enemies get -1500 attack until they are healed by a Special
@@ -17,7 +21,7 @@ effects:
 types:
 - Hit 3
 - Attack Debuff 3
-- DoT 3
+- Lasting DoT 3
 spiritBonus:
   spiritClass: Ranger
   all:
@@ -40,5 +44,5 @@ assist:
   - All enemies receive 100 Burn damage over 5 turns.
 image: https://i.imgur.com/abIYDoH.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

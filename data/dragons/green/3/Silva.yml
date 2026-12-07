@@ -1,21 +1,27 @@
 ---
 name: Silva
 fancy_name: Dragonling of the Forest
-source: season1
+source: dragon1
 speed: Average
 power: 7825
 attack: 9564
 defense: 9619
 health: 8677
 skill: Gust of Restoration
+skillsObj:
+  special: ds_silva
+  passives: ""
+  assist: da_resuscitatingBreath#heal=300;hit=100
 effects:
 - Recovers 2000 health for all allies.
-- Cleanses 2 status ailments from all allies.　
+- Cleanses 2 status ailments from all allies. (Status ailments are cleansed in the
+  order they have been received. The latest status ailments are cleansed first.)
 - All allies heal for 30% of the damage dealt by their Special Skills for 4 turns.
 - All allies get +1300 defense against Special Skills for 4 turns.
 types:
 - Healer All
-- Cleanser All
+- Cleanse Latest 2 Ailments All
+- Healer All on Damage Dealt by their SS
 - SS Defense Buff All
 spiritBonus:
   spiritClass: Druid
@@ -39,5 +45,5 @@ assist:
   - All allies regenerate 100 HP over 5 turns.
 image: https://i.imgur.com/rueNHXu.jpg
 dtReleased: "2024-09-17"
-dtModified: ""
+dtModified: "2026-12-02"
 ...

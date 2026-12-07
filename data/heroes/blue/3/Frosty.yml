@@ -22,13 +22,49 @@ dtModified: "2026-05-04"
 fancy_name: Northern Sentinel
 aetherPower: defense_up
 lb1:
-  power: 530
-  attack: 500
+  power: 529
+  attack: 499
   defense: 592
-  health: 888
+  health: 887
 lb2:
   power: 639
-  attack: 618
+  attack: 617
   defense: 732
   health: 1097
+costume:
+  design: costume1
+  bonuses: 17/18/18/5
+  class: Wizard
+  power: 548
+  attack: 521
+  defense: 618
+  health: 912
+  skill: Joyful Conjuration
+  effects:
+  - Recovers 35% health for all allies.
+  - Summons an Elf Minion for each ally with 10% HP and 10% attack inherited from
+    the caster.
+  - All allies get +25% defense for 4 turns.
+  types:
+  - Healer All
+  - Elf Minion Summoner All
+  - Defense Buff All
+  passives:
+  - 'Frost on Minion Hit: Each hit from the Minions owned by the character inflicts
+    196 Frost damage over 4 turns.'
+  image: https://i.imgur.com/29LV4R5.jpg
+  dtReleased: "2026-12-01"
+  dtModified: ""
+  fancy_name: Northern Alchemist
+  aetherPower: dodge
+  lb1:
+    power: 612
+    attack: 590
+    defense: 700
+    health: 1033
+  lb2:
+    power: 741
+    attack: 730
+    defense: 865
+    health: 1277
 ...

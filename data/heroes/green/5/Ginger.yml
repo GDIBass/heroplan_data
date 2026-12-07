@@ -15,7 +15,7 @@ effects:
 - For the next 3 turns, this character deals 500% damage to a random enemy each time
   any other ally casts their Special Skill. (Each character can trigger this effect
   once per turn.)
-- All allies' except the caster's Special Skill deal an additional +20% damage for
+- All allies' except the caster's Special Skill deal an additional +25% damage for
   3 turns.
 types:
 - Summoner All
@@ -23,7 +23,7 @@ types:
 - SS Damage Buff 4
 image: https://i.imgur.com/U9fsiDu.jpg
 dtReleased: "2023-12-01"
-dtModified: "2026-07-16"
+dtModified: "2026-12-05"
 fancy_name: Gnome Explorer
 aetherPower: regen
 lb1:
@@ -51,8 +51,10 @@ costume:
   - For the next 3 turns, this character deals 520% damage to a random enemy each
     time any other ally casts their Special Skill. (Damage is dealt on the first Special
     Skill cast of each character per turn.)
-  - All allies except the caster get +15% mana generation for 3 turns.
-  - All allies' except the caster's Special Skill deal an additional +24% damage for
+  - All allies except the caster get +15% mana generation for 3 turns. (Affects only
+    mana generated from matching shields or mana gained by the defense team at the
+    end of their turn.)
+  - All allies' except the caster's Special Skill deal an additional +30% damage for
     3 turns.
   types:
   - Summoner All
@@ -64,7 +66,7 @@ costume:
     500 Frost damage over 4 turns.'
   image: https://i.imgur.com/8ijqdEk.jpg
   dtReleased: "2025-12-01"
-  dtModified: "2026-09-07"
+  dtModified: "2026-12-05"
   fancy_name: Gnome Master of Gifts
   aetherPower: boosted_regen
   lb1:

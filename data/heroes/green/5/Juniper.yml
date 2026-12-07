@@ -1,0 +1,47 @@
+---
+name: Juniper
+source: titanhunter
+family: titanhunter
+speed: Fast
+class: Monk
+power: 1379
+attack: 1464
+defense: 1421
+health: 2459
+skill: Verdant Hunt
+effects:
+- Deals 600% damage to the target.
+- Against Titans, deals 700% damage.
+- The attack bypasses defensive buffs. (This includes counterattacks.)
+- The target gets -40% defense for 3 turns. Against Ice Titans, the target gets -60%
+  defense and the status effect lasts 2 turns longer.
+types:
+- Hit 1
+- Bypass
+- Defense Debuff 1
+passives:
+- 'Enhanced Shields on Special: Passive Skill as attacking character'
+- ' * Nature shields on the board become enhanced with +54% critical chance when this
+  character casts their Special Skill.'
+- 'Passive Skill as defending character:'
+- ' * Nature shields on the board become weakened with -47% accuracy when this character
+  casts their Special Skill.'
+- 'Mark of the Titan Hunter: When this character casts their Special Skill, they mark
+  a random enemy with a Hunting Flare for 4 turns. A target marked with a Hunting
+  Flare receives additional 150 damage when they receive a critical hit.'
+image: https://i.imgur.com/Awmrgdm.jpg
+dtReleased: "2026-12-06"
+dtModified: ""
+fancy_name: Vanguard of the Grove
+aetherPower: attack_up
+lb1:
+  power: 1476
+  attack: 1578
+  defense: 1531
+  health: 2650
+lb2:
+  power: 1671
+  attack: 1805
+  defense: 1752
+  health: 3033
+...
