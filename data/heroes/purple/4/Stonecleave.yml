@@ -10,8 +10,8 @@ defense: 622
 health: 1056
 skill: Dire Ghost
 effects:
-- Casts Full Removal on the caster. (Full Removal removes all status effects, stack,
-  Growth and Wither effects. Removes even status effects and stacks that are otherwise
+- Casts Full Removal on the caster. (Full Removal removes all status effects, stacks
+  and Growth and Wither effects. Removes even status effects and stacks that are otherwise
   Stubborn, undispellable or uncleansable.)
 - The caster shifts into Dire Ghost form for 4 turns.
 - While in Dire Ghost form, the caster automatically deals 210% damage against a random
@@ -20,13 +20,15 @@ effects:
   is strong against the caster. (While in a Ghost form, character can't gain mana
   and can't be healed by Special Skills, but is immune to normal attacks, Special
   Skill attacks, damage dealing passives, status effects and stacks. Immune to new
-  Growth, Wither and Insanity effects.)
+  Growth, Wither and Insanity effects. Each attempt to dispel, cleanse or reallocate
+  a Stubborn effect reduces the duration by 1 turn or decreases activations left by
+  1.)
 types:
 - Full Removal Self
 - Dire Ghost Self
 image: https://i.imgur.com/7VLylDF.jpg
 dtReleased: "2020-02-27"
-dtModified: "2026-11-02"
+dtModified: "2026-12-12"
 fancy_name: Relentless Draugr
 aetherPower: rage
 lb1:
