@@ -1,0 +1,47 @@
+---
+name: Emben
+fancy_name: One and a Half Hatchlings
+source: ancientUnderroot
+speed: Fast
+power: 7850
+attack: 9793
+defense: 9402
+health: 8716
+skill: Half-Aimed Havoc
+skillsObj:
+  special: ds_emben
+  passives: ""
+  assist: da_searingBlaze#hit=360;heal=60
+effects:
+- Deals 210% damage to the target and one random enemies.
+- All hit enemies receive 2100 Burn damage over 3 turns.
+- 'Growth: The caster get 1000 attack.'
+types:
+- Hit 1
+- Hit random one
+- DoT on hit
+- Attack Growth Self
+spiritBonus:
+  spiritClass: Rogue
+  all:
+    attack: "+100"
+    defense: "+80"
+    health: "+30"
+  elementalBond:
+    attack: "+15"
+    defense: "+10"
+    health: "+12"
+  classLink:
+    attack: "+15"
+    defense: "+10"
+    health: "+12"
+assist:
+  name: Searing Blaze
+  effects:
+  - Deals 360 damage to all enemies.
+  - Recovers 60 health for all allies.
+  - All enemies get -10% attack for 5 turns.
+image: https://i.imgur.com/z8vt76l.jpg
+dtReleased: "2026-12-08"
+dtModified: ""
+...

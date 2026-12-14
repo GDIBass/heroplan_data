@@ -11,13 +11,21 @@ health: 2305
 skill: Building Blocks
 effects:
 - Deals 450% damage to target and nearby enemies.
-- 'Growth: The caster and nearby allies get 200 attack.'
-- The caster and the nearby allies reflects all status ailments and 160% damage back
-  to the attacker and block other negative effects from enemies' Fire Special Skills
-  for 4 turns. This effect can't be dispelled. (Status effects cast by characters,
+- 'Growth: The caster and nearby allies get 240 attack.'
+- During the next 4 turns, the caster and the nearby allies reflects all status ailments
+  and 160% damage from Fire Special Skills back to the attacker, and block other negative
+  effects from them. This effect can't be dispelled. (Status effects cast by characters,
   Minions and Fiends on the same side cannot be reflected.)
 - The caster receive Slime Revive for 4 turns. This effect can't be dispelled.
 - If defeated while Slime Revive is active, the caster will be reborn as a Slime.
+- 'Slime:'
+- ' * 100% inherited health'
+- ' * 50% attack'
+- ' * 50% defense'
+- ' * Special Skill: Slime Slap (Deals 350% damage to the target.)'
+- ' * This effect can’t be dispelled.'
+- If the Slime is not defeated in 2 turns, it will be reborn as the character’s original,
+  form inheriting the Slime’s health and mana.
 types:
 - Hit 3
 - Attack Growth 3
@@ -31,7 +39,7 @@ passives:
   they summon a Slime Mega Minion for themselves with 50% HP and 40% attack.'
 image: https://i.imgur.com/xGYesJO.jpg
 dtReleased: "2025-11-26"
-dtModified: "2026-05-19"
+dtModified: "2026-12-08"
 fancy_name: Blob Builder Slime
 aetherPower: boosted_regen
 lb1:

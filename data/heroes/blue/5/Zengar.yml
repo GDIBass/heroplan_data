@@ -10,7 +10,11 @@ defense: 811
 health: 1730
 skill: Great Frost Axe
 effects:
-- This Special Skill has a chance to deal critical hits.
+- This Special Skill has a chance to deal critical hits. (The chance of dealing a
+  Critical hit is based on Hero's overall critical chance when the damage is dealt.
+  The chance is always at least 1%. Critical hits caused by this Special Skill deal
+  50% more damage. Critical hits reduce enemies' max health. This effect is stronger
+  against boosted health.)
 - Deals 200% damage to the target.
 - If the target is of Fire element, deals 450% damage to nearby enemies.
 - The target receives 447 Frost damage over 3 turns.
@@ -31,7 +35,7 @@ passives:
 - ' * Received damage: -10%'
 image: https://i.imgur.com/DQY3Orp.jpg
 dtReleased: "2023-01-30"
-dtModified: "2026-11-02"
+dtModified: "2026-12-08"
 fancy_name: Universal Beast
 aetherPower: rage
 lb1:
@@ -54,7 +58,11 @@ costume:
   health: 2525
   skill: Great Frost Hoe
   effects:
-  - This Special Skill has a chance to deal critical hits.
+  - This Special Skill has a chance to deal critical hits. (The chance of dealing
+    a Critical hit is based on Hero's overall critical chance when the damage is dealt.
+    The chance is always at least 1%. Critical hits caused by this Special Skill deal
+    50% more damage. Critical hits reduce enemies' max health. This effect is stronger
+    against boosted health.)
   - Deals 450% damage to the target.
   - If the target is of Fire element, deals 400% damage to nearby enemies.
   - Heals the caster by 30% of damage dealt.
@@ -66,7 +74,7 @@ costume:
   - Damage 2 if Fire
   - Dot 1
   - Dot 2 if Fire
-  - Self Heal
+  - Damage Heal Self
   passives:
   - 'Troop Mastery:'
   - 'Passive Skill as attacking character: This character''s Troops deal extra damage
@@ -79,7 +87,7 @@ costume:
     stacks cast by Fire characters.'
   image: https://i.imgur.com/Rl5qcPs.jpg
   dtReleased: "2025-08-12"
-  dtModified: "2026-11-02"
+  dtModified: "2026-12-08"
   fancy_name: Cultivating Beast
   aetherPower: counterattack
   lb1:

@@ -1124,6 +1124,114 @@ troops:
       name: Special Skill Damage Reduction
       description: Direct Special Damage taken by the character this troop is equipped to is reduced by -8%.
       image: https://i.imgur.com/BuULhKC.jpg
+  five_star_lucky:
+    key: five_star_lucky
+    id: 70
+    stars: 5
+    name: The Lucky Fool
+    description: Five star Lucky!
+    ability:
+      icon: https://i.imgur.com/Wd7rVLX.jpg
+      title: Lucky!
+      description: |-
+        The Hero equipped with this Troop gains a Troop Ability:
+         * The Hero has a 3% chance to be Lucky! and cast their Special Skill 2 times in a row.
+         * If there are any other Lucky! effects active, this Troop increases the chance by 6% instead.
+    images:
+      full:
+        purple: https://i.imgur.com/GYvRtzh.jpg
+        yellow: https://i.imgur.com/ma7wORu.jpg
+        blue: https://i.imgur.com/9s084TX.jpg
+        green: https://i.imgur.com/hqXlZr0.jpg
+        red: https://i.imgur.com/1l8tZKm.jpg
+      half:
+        purple: https://i.imgur.com/r936j1R.jpg
+        yellow: https://i.imgur.com/LLcZrJZ.jpg
+        blue: https://i.imgur.com/4Pytstj.jpg
+        green: https://i.imgur.com/Ncc38ue.jpg
+        red: https://i.imgur.com/88kTAUk.jpg
+    mana_bonus:
+      1: 1
+      9: 1
+      19: 1
+      28: 1
+    max_level_stats:
+      attack: 33
+      defense: 33
+      health: 35
+      mana: 11
+  five_star_revive_suppression_aura:
+    key: five_star_revive_suppression_aura
+    id: 71
+    stars: 5
+    name: Undead Warlock
+    description: Five star Revive Suppression Aura
+    ability:
+      icon: https://i.imgur.com/I8k8vHu.jpg
+      title: Revive Suppression Aura
+      description: |-
+        The Hero equipped with this Troop gains a Troop Ability that affects all enemies for the total duration of the battle.
+         * The chance of revivel is reduced by -10%. This effect can be active in addition to other effects that alter revive chance.
+         * If an enemy revives they receive -30% accuracy for 3 turns.
+         * Additional Undead Warlocks in the team do not increase the power of these effects.
+    images:
+      full:
+        purple: https://i.imgur.com/hHqmysz.jpg
+        yellow: https://i.imgur.com/xbcNeBc.jpg
+        blue: https://i.imgur.com/ZFpzuLl.jpg
+        green: https://i.imgur.com/o4TvwZy.jpg
+        red: https://i.imgur.com/sbwN46x.jpg
+      half:
+        purple: https://i.imgur.com/LTTMTVm.jpg
+        yellow: https://i.imgur.com/9VWUJFy.jpg
+        blue: https://i.imgur.com/kipshpK.jpg
+        green: https://i.imgur.com/o9QXKpr.jpg
+        red: https://i.imgur.com/krWxfuU.jpg
+    mana_bonus:
+      1: 1
+      9: 1
+      19: 1
+      28: 1
+    max_level_stats:
+      attack: 33
+      defense: 33
+      health: 35
+      mana: 11
+#  five_star_:
+#    key: five_star_
+#    id: 72
+#    stars: 5
+#    name: xx
+#    description: xx
+#    ability:
+#      icon: .jpg
+#      description: |-
+#        xx
+#         * xx
+#         * x
+#    images:
+#      full:
+#        purple: .jpg
+#        yellow: .jpg
+#        blue: .jpg
+#        green: .jpg
+#        red: .jpg
+#      half:
+#        purple: .jpg
+#        yellow: .jpg
+#        blue: .jpg
+#        green: .jpg
+#        red: .jpg
+#    mana_bonus:
+#      1: 1
+#      9: 1
+#      19: 1
+#      28: 1
+#    max_level_stats:
+#      attack: 33
+#      defense: 33
+#      health: 35
+#      mana: 11
 
 max_level_by_stars:
   1: 10

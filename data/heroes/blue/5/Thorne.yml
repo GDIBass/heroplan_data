@@ -154,4 +154,37 @@ costume4:
     attack: 1502
     defense: 1607
     health: 2866
+costume5:
+  design: stylish
+  bonuses: 90/90/95/5
+  class: Paladin
+  power: 1342
+  attack: 1318
+  defense: 1426
+  health: 2550
+  skill: Stylish Finisher
+  effects:
+  - Deals 670% damage to the target and minor damage to nearby enemies.
+  - If the enemy has less than 50% health remaining, deals 800% damage to the target
+    and minor damage to nearby enemies instead.
+  types:
+  - Hit 3
+  passives:
+  - 'Stylish!: 65% chance to replace incoming negative effects with matching positive
+    ones.'
+  image: https://i.imgur.com/73nOXHv.jpg
+  dtReleased: "2026-12-11"
+  dtModified: ""
+  fancy_name: Wielder of Style
+  aetherPower: special_boost
+  lb1:
+    power: 1437
+    attack: 1420
+    defense: 1537
+    health: 2748
+  lb2:
+    power: 1626
+    attack: 1625
+    defense: 1758
+    health: 3145
 ...

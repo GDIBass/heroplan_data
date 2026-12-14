@@ -50,4 +50,57 @@ lb2:
   attack: 937
   defense: 1206
   health: 2301
+costume:
+  design: costume1
+  bonuses: 57/57/57/5
+  class: Monk
+  power: 1382
+  attack: 1175
+  defense: 1551
+  health: 2942
+  skill: Picnic Bag
+  effects:
+  - Each ally receives buffs based on their current health.
+  - 'Full HP:'
+  - ' * The ally get +55% attack for 3 turns.'
+  - ' * The ally get +35 defense for 3 turns.'
+  - 'Above or equal to 50% HP:'
+  - ' * The ally gets +55% defense for 3 turns.'
+  - ' * The ally gets +35% mana generation for 3 turns.'
+  - 'Below 50% HP:'
+  - ' * The ally regenerates 900 boosted health over 3 turns. Boosted health can exceed
+    max HP.'
+  - ' * The ally gets +55 defense for 3 turns.'
+  - ' * The ally counterattacks with 140% of the damage received for 3 turns.'
+  types:
+  - Attack Buff All max HP
+  - Defense Buff All
+  - Mana Generation Buff All above 50% HP
+  - HoT All below 50% HP
+  - Counterattack All below 50% HP
+  passives:
+  - 'Resist Special Skill Blocking: This character is immune to status ailments that
+    prevent the use of Special Skills.'
+  - 'Repair Core: The Construct Core of this character is a Repair Core. The Repair
+    Core activates each time this character''s Special Skill is cast'
+  - ' * With a fully charged Repair Core, boosts the health of all allies by 26%.'
+  - ' * The healing is scaled by the amount of charge in the Core. All charge is exhausted
+    when the Core is activated.'
+  - 'Energy Saver: When the Core of this character is activated, only 50% of their
+    Core charge is exhausted.'
+  image: https://i.imgur.com/B6c80iH.jpg
+  dtReleased: "2026-12-09"
+  dtModified: ""
+  fancy_name: Snack-It-All-Construct
+  aetherPower: damage_reduction
+  lb1:
+    power: 1479
+    attack: 1266
+    defense: 1671
+    health: 3171
+  lb2:
+    power: 1675
+    attack: 1449
+    defense: 1913
+    health: 3628
 ...

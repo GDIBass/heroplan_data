@@ -131,4 +131,38 @@ costume3:
     attack: 704
     defense: 689
     health: 1412
+costume4:
+  design: stylish
+  bonuses: 25/25/30/5
+  class: Fighter
+  power: 547
+  attack: 548
+  defense: 503
+  health: 1069
+  skill: Stars of Style
+  effects:
+  - Deals 265% damage to the target.
+  - If the target has less than 50% health remaining, deals 335% damage instead.
+  - Heals the caster for 48% of damage dealt.
+  types:
+  - Hit 1
+  - Heal Self of damage dealt
+  passives:
+  - 'Stylish!: 65% chance to replace incoming negative effects with matching positive
+    ones.'
+  image: https://i.imgur.com/CnBe0xL.jpg
+  dtReleased: "2026-12-11"
+  dtModified: ""
+  fancy_name: Stylish Assassin
+  aetherPower: special_boost
+  lb1:
+    power: 611
+    attack: 621
+    defense: 570
+    health: 1211
+  lb2:
+    power: 740
+    attack: 767
+    defense: 704
+    health: 1497
 ...

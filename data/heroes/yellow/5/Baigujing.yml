@@ -1,0 +1,59 @@
+---
+name: Baigujing
+source: kingdom
+family: ghosts
+speed: Fast
+class: Cleric
+power: 1383
+attack: 1446
+defense: 1435
+health: 2502
+skill: Elegant Spellblade
+effects:
+- Cleanses status ailments from all allies.
+- Deals 570% damage to the target.
+- The target receives 1908 Sand damage over 3 turns. This effect is Stubborn. (Each
+  attempt to dispel, cleanse or reallocate a Stubborn effect reduces the duration
+  by 1 turn or decreases activations left by 1.)
+- The caster shifts into Vengeful Ghost form for 2 turns. At the end of each turn,
+  Vengeful Ghost deals 350% damage to a random enemy and dispels 1 buff from them.
+  This effect is Stubborn. (While in a Ghost form, character can't gain mana and can't
+  be healed by Special Skills, but is immune to normal attacks, Special Skill attacks,
+  damage dealing passives, status effects and stacks. Immune to new Growth, Wither
+  and Insanity effects. Each attempt to dispel, cleanse or reallocate a Stubborn effect
+  reduces the duration by 1 turn or decreases activations left by 1.)
+types:
+- Cleanser All
+- Hit 1
+- DoT 1
+- Vengeful Ghost Self
+passives:
+- 'Vengeful Haunting: When this character loses more than 30% of max health at once,
+  the following effects activate.'
+- ' * This character casts Full Removal on themselves. (Full Removal removes all status
+  effects, stacks and Growth and Wither effects. Removes even status effects and stacks
+  that are otherwise Stubborn, undispellable or uncleansable.)'
+- ' * This character shifts into Vengeful Ghost form for 2 turns. At the end of each
+  turn, Vengeful Ghost deals 350% damage to a random enemy and dispels 1 buff from
+  them. This effect is Stubborn. (While in a Ghost form, character can''t gain mana
+  and can''t be healed by Special Skills, but is immune to normal attacks, Special
+  Skill attacks, damage dealing passives, status effects and stacks. Immune to new
+  Growth, Wither and Insanity effects. Each attempt to dispel, cleanse or reallocate
+  a Stubborn effect reduces the duration by 1 turn or decreases activations left by
+  1.)'
+image: https://i.imgur.com/y3S0g6n.jpg
+dtReleased: "2026-12-12"
+dtModified: ""
+fancy_name: White-Bone Ghost
+aetherPower: attack_up
+lb1:
+  power: 1480
+  attack: 1558
+  defense: 1546
+  health: 2697
+lb2:
+  power: 1676
+  attack: 1783
+  defense: 1769
+  health: 3086
+...

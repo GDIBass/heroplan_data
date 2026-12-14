@@ -39,4 +39,48 @@ lb2:
   attack: 1325
   defense: 1244
   health: 2121
+costume:
+  design: costume1
+  bonuses: 39/40/40/5
+  class: Paladin
+  power: 1380
+  attack: 1499
+  defense: 1409
+  health: 2405
+  skill: Protein Corruption
+  effects:
+  - All allies get +150% normal attack for 4 turns. (If additional effects increase
+    attack in general, normal attacks can have a total maximum of +200% increased
+    power.)
+  - All enemies get -60% defense for 4 turns.
+  - All Dark allies get +30% defense for 4 turns.
+  types:
+  - Titan Attack Buff All
+  - Defense Debuff All
+  - Elemental Defense Buff All
+  passives:
+  - 'Troop Mastery:'
+  - 'Passive Skill as attacking character: This character''s Troops deal extra damage
+    against the weaker element.'
+  - ' * Extra damage dealt: +150%'
+  - 'Passive Skill as defending character: This character receives less damage from
+    Troops of the stronger element.'
+  - ' * Received damage: -25%'
+  - 'Resist Holy Ailments: This character is immune to status ailments and negative
+    stacks cast by Holy characters.'
+  image: https://i.imgur.com/CPt15kz.jpg
+  dtReleased: "2026-12-07"
+  dtModified: ""
+  fancy_name: Sporty Hazard
+  aetherPower: defense_up
+  lb1:
+    power: 1478
+    attack: 1615
+    defense: 1518
+    health: 2592
+  lb2:
+    power: 1673
+    attack: 1848
+    defense: 1737
+    health: 2966
 ...

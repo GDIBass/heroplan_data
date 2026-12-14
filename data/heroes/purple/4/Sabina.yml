@@ -165,4 +165,38 @@ costume4:
     attack: 1044
     defense: 983
     health: 1447
+costume5:
+  design: stylish
+  bonuses: 30/30/30/5
+  class: Sorcerer
+  power: 810
+  attack: 911
+  defense: 759
+  health: 1388
+  skill: Fog of the Stylish
+  effects:
+  - Recovers 54% health for the ally with the lowest remaining HP. All other allies
+    recover 47% health.
+  - Dispels buffs from all enemies.
+  types:
+  - Healer All
+  - Dispels Buffs All
+  passives:
+  - 'Stylish!: 65% chance to replace incoming negative effects with matching positive
+    ones.'
+  image: https://i.imgur.com/XGfJuZz.jpg
+  dtReleased: "2026-12-11"
+  dtModified: ""
+  fancy_name: Stylish Deathbound Lady
+  aetherPower: special_armor
+  lb1:
+    power: 872
+    attack: 989
+    defense: 824
+    health: 1508
+  lb2:
+    power: 999
+    attack: 1148
+    defense: 956
+    health: 1749
 ...

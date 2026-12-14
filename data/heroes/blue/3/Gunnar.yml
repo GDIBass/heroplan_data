@@ -133,4 +133,40 @@ costume3:
     attack: 731
     defense: 755
     health: 1165
+costume4:
+  design: stylish
+  bonuses: 25/25/30/5
+  class: Paladin
+  power: 542
+  attack: 542
+  defense: 580
+  health: 894
+  skill: Style Link
+  effects:
+  - All allies become Soul Connected for 5 turns. Soul Connected allies share received
+    damage.
+  - All allies get +60% defense for 5 turns.
+  - All allies regenerate 300 HP over 5 turns.
+  types:
+  - Ally Damage Share
+  - Defense Buff All
+  - HoT All
+  passives:
+  - 'Stylish!: 65% chance to replace incoming negative effects with matching positive
+    ones.'
+  image: https://i.imgur.com/TEEHNMp.jpg
+  dtReleased: "2026-12-11"
+  dtModified: ""
+  fancy_name: Stylish Knight
+  aetherPower: special_armor
+  lb1:
+    power: 605
+    attack: 614
+    defense: 657
+    health: 1013
+  lb2:
+    power: 733
+    attack: 759
+    defense: 812
+    health: 1252
 ...

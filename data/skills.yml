@@ -2763,4 +2763,59 @@ dot3UntilHealed:
     dot3Type: Frost
   types:
   - Lasting DoT 3
+ds_ixalath:
+  key: ds_ixalath
+  title: Rimepierce
+  text: |-
+    @hit1#hit=340%@
+    @normalAttDmgDebuff1#dmgP=+100%;turns=3@
+    @healingResist1#resistDmg1=3000;turns=3@
+    @dealsExtra#elem=Fire@
+normalAttDmgDebuff1:
+  key: normalAttDmgDebuff1
+  text: The target receives {dmgP} increased damage from normal attacks for {turns}
+    turns.
+  vars:
+    dmgP: +100%
+    turns: 3
+  types:
+  - Increased Damage from normal Attack 1
+healingResist1:
+  key: healingResist1
+  text: The target resists healing and receives 3000 damage per each resisted healing
+    for 3 turns.
+  vars:
+    resistDmg1: 3000
+    turns: 3
+  types:
+  - Healing Resist Debuff 1
+  - Damage on each Resisted Healing 1
+ds_emben:
+  key: ds_emben
+  title: Half-Aimed Havoc
+  text: |-
+    @hit1HitRandom#hit=210%;random=one@
+    @dotOnHit#dot=2100;dotType=Burn;turns=3@
+    @growthAttSelf#grow1=1000@
+growthAttSelf:
+  key: growthAttSelf
+  text: 'Growth: The caster get {grow1} attack. @info_witherGrowth#display=none@'
+  vars:
+    grow1: 999
+  types:
+  - Attack Growth Self
+info_witherGrowth:
+  key: info_witherGrowth
+  title: Additional Info
+  text: |-
+    Wither and Growth modify character's Ability Scores. The effect remains even if the character is defeated.
+     * Additional Wither and Growth effects modify the Ability Scores further.
+     * Cleansing weakens Wither by -50%.
+     * Dispelling weakens Growth by -50%.
+    Limits for modified Ability Scores:
+     * Min 30% and max 170% of their original values.
+     * Other buffs and debuffs are applied to modified Ability Scores.
+    This effect is less effective when activated by monsters and bosses.
+  vars:
+    display: none
 ...
