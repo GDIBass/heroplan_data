@@ -10,15 +10,14 @@ defense: 799
 health: 1449
 skill: Spirited Slash
 effects:
-- Deals 400% Spirit Slash damage to the target. Spirit Slash safely removes buffs
-  before dealing damage. (Damage is reduced by -40% for each removed buff. Undispellable
-  buffs are also removed.)
-- Nearby allies dance the Vibrant Fortune Dance for 4 turns.
-- Vibrant Fortune Dance
-- ' * +40% defense.'
-- ' * Dealt damage is increased by +15%. The effect is +20% against Ice targets.'
-- ' * Received damage is reduced by -15%. The effect is -20% against Fire Special
-  Skills.'
+- Deals 280% Spirit Slash damage to the target. Spirit Slash safely removes buffs
+  before dealing damage. (Damage increases by +200 for each removed buff from the
+  enemy, up to +600 damage. Undispellable buffs are also removed.)
+- Nearby allies dance the Fortune Dance for 4 turns.
+- Fortune Dance
+- ' * +45% attack.'
+- ' * +40 defense.'
+- ' * +15% mana generation'
 - ' * Fortune Dances stack with other Dance effects. (All existing status effects
   will be removed when Fortune Dance status effects is added, except other Dance status
   effects. Fortune Dances gives immunity to new status effects, except other Dance
@@ -29,11 +28,11 @@ types:
 - Spirit Slash Hit 1
 - Vibrant Fortune Dance Buff 2
 passives:
-- 'Fierce Dancer: If any allies are Dancing, this character''s Special Skill deals
-  +30% more damage.'
+- 'Fierce Dancer: If any allies are Dancing, deals 50 damage to all enemies at the
+  end of the turn.'
 image: https://i.imgur.com/mKc1xR3.jpg
 dtReleased: "2026-02-17"
-dtModified: ""
+dtModified: "2026-12-15"
 fancy_name: Junior Dragon Dancer
 aetherPower: special_boost
 lb1:
@@ -42,8 +41,8 @@ lb1:
   defense: 868
   health: 1574
 lb2:
-  power: 984
-  attack: 1035
-  defense: 1006
-  health: 1825
+  power: 985
+  attack: 1036
+  defense: 1007
+  health: 1826
 ...

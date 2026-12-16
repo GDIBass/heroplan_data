@@ -16,7 +16,7 @@ effects:
   50% more damage. Critical hits reduce enemies' max health. This effect is stronger
   against boosted health.)
 - Deals 500% damage to all enemies.
-- All enemies are immune to a new status effect buffs for 5 turns, and receive 500
+- All enemies are immune to a new status effect buffs for 5 turns, and receive 600
   damage for each attempted buff. This effect is Stubborn. (Each attempt to dispel,
   cleanse or reallocate a Stubborn effect reduces the duration by 1 turn, or decreases
   activations left by 1.)
@@ -24,7 +24,7 @@ effects:
   and Growth and Wither effects. Removes even effects and stacks that are otherwise
   undispellable or uncleansable.)
 - The caster shifts into Vengeful Ghost form for 2 turns. At the end of each turn,
-  Vengeful Ghost deals 350% damage to a random enemy and dispels 1 buff from them.
+  Vengeful Ghost deals 375% damage to a random enemy and dispels 1 buff from them.
   This effect is Stubborn. (While in a Ghost form, character can't gain mana and can't
   be healed by Special Skills, but immune to normal attacks, Special Skill attacks,
   damage dealing passives, immune to new Growth, Wither and Insanity effects. Each
@@ -51,9 +51,10 @@ passives:
   Growth, Wither and Insanity effects. Each attempt to dispel, cleanse or reallocate
   a Stubborn effect reduces the duration by 1 turn or decreases activations left by
   1.)'
+- 'Resist Mana Reduction: This character is immune to mana reductions.'
 image: https://i.imgur.com/bNEh23O.jpg
 dtReleased: "2026-11-06"
-dtModified: "2026-11-06"
+dtModified: "2026-12-16"
 fancy_name: Ghost of Forgotten Grave
 aetherPower: special_armor
 lb1:

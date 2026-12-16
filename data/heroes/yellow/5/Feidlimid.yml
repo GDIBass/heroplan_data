@@ -13,8 +13,8 @@ effects:
 - Deals 330% damage to all enemies.
 - Deals additional 10% damage for each status ailment on enemies, up to 400% damage
   in total.
-- All enemies get -30% defense for 4 turns.
-- All enemies get -30% attack for 4 turns.
+- All enemies get -35% defense for 4 turns.
+- All enemies get -40% attack for 4 turns.
 - All enemies get -30% mana generation for 4 turns. (Affects only mana generated from
   matching shields or mana gained by the defense team at the end of their turn.)
 types:
@@ -30,7 +30,7 @@ passives:
   of all ailments on all enemies is increased by 1 turn.'
 image: https://i.imgur.com/n0uWNSQ.jpg
 dtReleased: "2026-11-11"
-dtModified: "2026-12-04"
+dtModified: "2026-12-16"
 fancy_name: Mighty General of Bristle Woods
 aetherPower: attack_up
 lb1:

@@ -26,17 +26,17 @@ passives:
   Skills and takes +40% increased damage from status ailments. Against Dryads the
   enemy has -60% defense against Special Skills and takes +60% increased damage from
   status ailments.)'
-- 'Ethereal Petal Veil: After casting a Special Skill this character is Camouflaged
-  and can’t be directly targeted by enemy Special Skills for 5 turns. This effect
-  can’t be dispelled or reallocated. (Selecting the character as a target on defense
-  is prevented. On attack the character will not be targeted. Special Skills that
-  hit specific positions such as edges of the formation bypass Camouflage. If the
-  last character in the battle is Camouflaged, they will be hit automatically. A Camouflaged
-  character can be healed and damaged by Special Skills, status effects and normal
-  attacks.)'
+- 'Ethereal Petal Veil: At the start of each battle and after casting a Special Skill
+  this character is Camouflaged and can’t be directly targeted by enemy Special Skills
+  for 5 turns. This effect can’t be dispelled or reallocated. (Selecting the character
+  as a target on defense is prevented. On attack the character will not be targeted.
+  Special Skills that hit specific positions such as edges of the formation bypass
+  Camouflage. If the last character in the battle is Camouflaged, they will be hit
+  automatically. A Camouflaged character can be healed and damaged by Special Skills,
+  status effects and normal attacks.)'
 image: https://i.imgur.com/NsF3mbD.jpg
 dtReleased: "2026-06-15"
-dtModified: ""
+dtModified: "2026-12-16"
 fancy_name: Enchanter of the Ancient Bloom
 aetherPower: boosted_regen
 lb1:
