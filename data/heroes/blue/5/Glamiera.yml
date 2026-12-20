@@ -10,16 +10,16 @@ defense: 1374
 health: 2416
 skill: You Look Wonderful Tonight
 effects:
-- 'Less than 40 Humility:'
+- 'Less than 35 Humility:'
 - Deals 280% damage to all enemies.
 - All enemies reflect status effect buffs to a random character on the opposing team
   for 3 turns. (Only dispellable buffs are reflected.)
-- All allies counterattack with 80% of the damage received for 3 turns.
-- '40 or more Humility:'
+- All allies counterattack with 90% of the damage received for 3 turns.
+- '35 or more Humility:'
 - Deals 320% damage to all enemies.
 - All enemies reflect status effect buffs to a random character on the opposing team
   for 3 turns. (Only dispellable buffs are reflected.)
-- All allies counterattack with 110% of the damage received for 3 turns.
+- All allies counterattack with 120% of the damage received for 3 turns.
 types:
 - Humility
 - Hit All
@@ -35,7 +35,7 @@ passives:
   or from a negative stack, they will recover that much health instead.'
 image: https://i.imgur.com/5KRbbot.jpg
 dtReleased: "2026-08-14"
-dtModified: ""
+dtModified: "2026-12-16"
 fancy_name: Magical Mirror of the Bewitched Castle
 aetherPower: counterattack
 lb1:

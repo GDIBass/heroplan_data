@@ -2818,4 +2818,65 @@ info_witherGrowth:
     This effect is less effective when activated by monsters and bosses.
   vars:
     display: none
+s_branchbrow:
+  key: s_branchbrow
+  title: Obsidian Twig
+  text: |-
+    @hit2Edge#hit=500%@
+    @wild_dot2#turns=4;dot=214;dotWild=642;dotType=Bleed@
+    @healingResist2#resistDmg=250;resistTurns=4@
+info_wild:
+  key: info_wild
+  text: |-
+    Wild adds a chance each turn for this effect to be more powerful.
+    This Wild effect has a {extraPerc} chance to deal {extraDmg} extra damage that turn. When extra damage is dealt,  the effect also reduces enemies' max health and is stronger against boosted health.
+    Wild effects bypass most effects that would normally prevent them from being applied.
+    Wild effects can be applied in addition to other effects of the same type.
+  vars:
+    display: inlineParenthesis
+    extraPerc: 50%
+    extraDmg: +200%
+wild_dot2:
+  key: wild_dot2
+  title: Wild
+  text: 'Wild: For {turns} turns, the enemies on the edges on the enemy formation
+    receive {dot} or {dotWild} {dotType} damage each turn. @info_wild@'
+  vars:
+    turns: 4
+    dot: 214
+    dotWild: 642
+    dotType: Bleed
+  types:
+  - Wild DoT 2
+healingResist2:
+  key: healingResist2
+  text: The enemies on the edges of the enemy formation resist healing and receive
+    {resistDmg} damage per each resisted healing for {resistTurns} turns.
+  vars:
+    resistDmg: 999
+    resistTurns: 4
+  types:
+  - Healing Resist Debuff 2
+  - Damage on each Resisted Healing 2
+p_nibble:
+  key: p_nibble
+  icon: /img/skills/passive_nibble.webp
+  title: Nibble
+  text: When any other ally casts a Special Skill, this character deals {hit} damage
+    to a random enemy. The enemy gets {defP} defense for {turns} turns.
+  vars:
+    hit: 200%
+    defP: -35%
+    turns: 3
+p_tinyFrame:
+  key: p_tinyFrame
+  title: 'Trait: Tiny Frame'
+  text: |-
+    This character is not affected by effects that increase or reduce {ability}.
+    This includes
+     * Status effect buffs and ailments
+     * Positive and negative Stacks
+     * Growth and Wither effects
+  vars:
+    ability: attack
 ...

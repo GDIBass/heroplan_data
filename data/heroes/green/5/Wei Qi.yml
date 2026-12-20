@@ -10,15 +10,14 @@ defense: 1303
 health: 2276
 skill: Slash of the Vibrant Lion
 effects:
-- Deals 700% Spirit Slash damage to the target. Spirit Slash safely removes buffs
-  before dealing damage. (Damage is reduced by -50% for each removed buff. Undispellable
-  buffs are also removed.)
-- Nearby allies dance the Vibrant Fortune Dance for 4 turns.
-- Vibrant Fortune Dance
-- ' * +50% defense.'
-- ' * Dealt damage is increased by +20%. The effect is +30% against Ice targets.'
-- ' * Received damage is reduced by -20%. The effect is -30% against Fire Special
-  Skills.'
+- Deals 550% Spirit Slash damage to the target. Spirit Slash safely removes buffs
+  before dealing damage. (Damage is increased by +500 for each removed buff from the
+  enemy, up to +1500 damage. Undispellable buffs are also removed.)
+- Nearby allies dance the Fortune Dance for 4 turns.
+- Fortune Dance
+- ' * +60% attack.'
+- ' * +50 defense.'
+- ' * +20% mana generation.'
 - ' * Fortune Dances stack with other Dance effects. (All existing status effects
   will be removed when Fortune Dance status effects is added, except other Dance status
   effects. Fortune Dances gives immunity to new status effects, except other Dance
@@ -29,21 +28,21 @@ types:
 - Spirit Slash Hit 1
 - Vibrant Fortune Dance Buff 2
 passives:
-- 'Fierce Dancer: If any allies are Dancing, this character''s Special Skill deals
-  +30% more damage.'
+- 'Fierce Dancer: If any allies are Dancing, deals 50 damage to all enemies at the
+  end of the turn.'
 image: https://i.imgur.com/sX96ELk.jpg
 dtReleased: "2026-02-17"
-dtModified: ""
+dtModified: "2026-12-15"
 fancy_name: Snow Lion Dancer
 aetherPower: attack_up
 lb1:
-  power: 1372
+  power: 1371
   attack: 1458
-  defense: 1405
+  defense: 1404
   health: 2453
 lb2:
   power: 1551
   attack: 1668
   defense: 1607
-  health: 2806
+  health: 2807
 ...

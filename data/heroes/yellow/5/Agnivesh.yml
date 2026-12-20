@@ -16,7 +16,8 @@ effects:
   600 of additional damage. Status effects affecting damage dealt do affect the extra
   damage. Defense stat does not affect the extra damage. Status effects affecting
   attack stack do not affect the extra damage.)'
-- All enemies resist new Minions for 4 turns.
+- All enemies can't summon new Minions with Special Skill and receives 400 damage
+  for each Minion they attempted to summon for 4 turns.
 - All enemies can't revive their allies or themselves for 4 turns.
 types:
 - Hit All
@@ -24,6 +25,8 @@ types:
 - Resist New Minion Debuff All
 - Revive Block All
 passives:
+- 'Stop Chain Attacks: Special Skills that chain or attack multiple times stop at
+  this characters. Does not stop friendly effects.'
 - 'Mana on Damage Received:'
 - ' * When this character receives direct damage from Special Skills or Normal Attacks
   they receive a small amount of mana.'
@@ -32,7 +35,7 @@ passives:
   and Mega Minions.'
 image: https://i.imgur.com/IZe1abA.jpg
 dtReleased: "2026-11-16"
-dtModified: ""
+dtModified: "2026-12-16"
 fancy_name: Divine Pyromancer
 aetherPower: attack_up
 lb1:

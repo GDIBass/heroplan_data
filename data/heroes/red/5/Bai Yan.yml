@@ -10,14 +10,15 @@ defense: 1330
 health: 2290
 skill: Aura of the Fiery Lion
 effects:
-- Boosts the caster and nearby allies' health by 1300 with Spirit Aura. Spirit Aura
-  safely removes status ailments before boosting health. (The health boost is reduced
-  by -100 for each removed ailment. Stubborn and Uncleansable ailments are also removed.)
-- Nearby allies dance the Fiery Fortune Dance for 4 turns.
-- Fiery Fortune Dance
-- ' * +50% attack.'
-- ' * Dealt damage is increased by +20%. The effect is +30% against Nature targets.'
-- ' * Received damage is reduced by -20%. The effect is -30% against Ice Special Skills.'
+- Boosts the caster and nearby allies' health by 1000 with Spirit Aura. Spirit Aura
+  safely removes status ailments before boosting health. (The health boost increases
+  by +100 for each removed ailment from the ally, up to +300 health. Stubborn and
+  Uncleansable ailments are also removed.)
+- Nearby allies dance the Fortune Dance for 4 turns.
+- Fortune Dance
+- ' * +60% attack.'
+- ' * +50 defense.'
+- ' * +20% mana generation.'
 - ' * Fortune Dances stack with other Dance effects. (All existing status effects
   will be removed when Fortune Dance status effects is added, except other Dance status
   effects. Fortune Dances gives immunity to new status effects, except other Dance
@@ -32,7 +33,7 @@ passives:
   Skill, boosts the health of all allies by 400. Boosted health can exceed max HP.'
 image: https://i.imgur.com/EthkTxy.jpg
 dtReleased: "2026-02-17"
-dtModified: "2026-11-02"
+dtModified: "2026-12-15"
 fancy_name: Lion Dance Drummer
 aetherPower: defense_up
 lb1:
