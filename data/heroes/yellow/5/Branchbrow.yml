@@ -1,0 +1,56 @@
+---
+name: Branchbrow
+source: wilderness
+family: rodent
+speed: Average
+class: Paladin
+power: 1386
+attack: 1431
+defense: 1456
+health: 2521
+skillsObj:
+  special: s_branchbrow
+  passives: "@p_nibble#hit=200%;defP=-35%;turns=3@\r\n@p_tinyFrame#ability=attack@"
+skill: Obsidian Twig
+effects:
+- Deals 500% damage to the enemies on the edges of the enemy formation. If there is
+  only one enemy, the damage is doubled.
+- 'Wild: For 4 turns, the enemies on the edges on the enemy formation receive 214
+  or 642 Bleed damage each turn. (Wild adds a chance each turn for this effect to
+  be more powerful. This Wild effect has a 50% chance to deal +200% extra damage that
+  turn. When extra damage is dealt,  the effect also reduces enemies'' max health
+  and is stronger against boosted health. Wild effects bypass most effects that would
+  normally prevent them from being applied. Wild effects can be applied in addition
+  to other effects of the same type.)'
+- The enemies on the edges of the enemy formation resist healing and receive 250 damage
+  per each resisted healing for 4 turns.
+types:
+- Hit 2
+- Wild DoT 2
+- Healing Resist Debuff 2
+- Damage on each Resisted Healing 2
+passives:
+- 'Nibble: When any other ally casts a Special Skill, this character deals 200% damage
+  to a random enemy. The enemy gets -35% defense for 3 turns.'
+- 'Trait: Tiny Frame: This character is not affected by effects that increase or reduce
+  attack.'
+- This includes
+- ' * Status effect buffs and ailments'
+- ' * Positive and negative Stacks'
+- ' * Growth and Wither effects'
+image: https://i.imgur.com/SqTRH5D.jpg
+dtReleased: "2026-12-20"
+dtModified: ""
+fancy_name: The Vigilant Harvest Mouse
+aetherPower: defense_up
+lb1:
+  power: 1484
+  attack: 1542
+  defense: 1569
+  health: 2717
+lb2:
+  power: 1681
+  attack: 1765
+  defense: 1796
+  health: 3110
+...
